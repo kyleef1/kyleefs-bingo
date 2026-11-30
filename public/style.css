@@ -1,0 +1,49 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 5px;
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.square {
+    aspect-ratio: 1;
+    background-color: #252525;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: clamp(10px, 2vw, 15px);
+    cursor: pointer;
+}
+
+.square:hover {
+    background-color: #383838;
+}
+
+.square.completed {
+    background-color: #287a45;
+}
+
+#player-color {
+    background-color: #252525;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+#scores {
+    font-size: 14px;
+    color: #cccccc;
+}

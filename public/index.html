@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OoT Switch 2 Bingo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Ocarina of Time Bingo</h1>
+
+<div id="player-controls">
+    <label for="player-color">Player colour:</label>
+
+    <select id="player-color">
+        <option value="blue">Blue</option>
+        <option value="red">Red</option>
+        <option value="green">Green</option>
+        <option value="yellow">Yellow</option>
+    </select>
+</div>
+
+<p id="scores"></p>
+
+    <p id="progress">0 / 25 completed</p>
+
+    <div id="board"></div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
