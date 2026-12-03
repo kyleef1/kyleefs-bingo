@@ -7,31 +7,33 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Kyleef's Bingo</h1>
-<div id="game-controls">
-    <label for="game-select">Select game:</label>
-    <select id="game-select"></select>
-</div>
-
-<button id="generate-board">Generate Board</button>
-
-<div id="player-controls">
-    <label for="player-color">Player colour:</label>
-
-    <select id="player-color">
-        <option value="blue">Blue</option>
-        <option value="red">Red</option>
-        <option value="green">Green</option>
-        <option value="yellow">Yellow</option>
-    </select>
-</div>
-
-<p id="scores"></p>
-
-    <p id="progress">0 / 25 completed</p>
-
-    <div id="board"></div>
-
+    <main class="workspace">
+        <section class="board-panel" aria-label="Bingo board">
+            <div class="board-header"><span>Bingo board</span><span id="progress">0 / 25 completed</span></div>
+            <div id="board"></div>
+        </section>
+        <aside class="sidebar" aria-label="Game controls">
+            <section class="panel">
+                <h2>Scores</h2>
+                <div id="scores"></div>
+            </section>
+            <section class="panel" id="player-controls">
+                <h2>Player</h2>
+                <label for="player-name">Your name</label>
+                <form id="name-form"><input id="player-name" maxlength="24" required autocomplete="off"><button type="submit">Save</button></form>
+                <label>Your colour</label>
+                <div id="palette" aria-label="Player colours"></div>
+                <p id="notice" role="status"></p>
+            </section>
+            <section class="panel" id="game-controls">
+                <h2>Game</h2>
+                <label for="game-select">Select game</label>
+                <select id="game-select"></select>
+                <button id="generate-board" type="button">Generate Board</button>
+            </section>
+            <div id="connection" role="status">Disconnected</div>
+        </aside>
+    </main>
     <script src="/socket.io/socket.io.js"></script>
     <script src="script.js"></script>
 </body>
