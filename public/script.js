@@ -1,6 +1,20 @@
-const socket=io();
+const socket=io({autoConnect:false});
 const $=id=>document.getElementById(id);
-let token; try {token=localStorage.getItem('bingo-player-token');} catch {}
+const tokenKey='bingo-player-token';
+let token;
+function getToken(){
+    try {
+        let saved=localStorage.getItem(tokenKey);
+        if(!saved || !/^[0-9a-f-]{36}$/i.test(saved)){
+            const bytes=crypto.getRandomValues(new Uint8Array(16));
+            bytes[6]=(bytes[6]&15)|64; bytes[8]=(bytes[8]&63)|128;
+            const hex=Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');
+            saved=`${hex.slice(0,8)}-${hex.slice(8,12)}-${hex.slice(12,16)}-${hex.slice(16,20)}-${hex.slice(20)}`;
+            localStorage.setItem(tokenKey,saved);
+        }
+        return saved;
+    } catch { return null; }
+}
 let myId=null, colors={}, state=null;
 const squares=Array.from({length:25},(_,index)=>{
     const b=document.createElement('button'); b.className='square'; b.textContent=`Goal ${index+1}`; b.disabled=true;
@@ -34,7 +48,7 @@ function render(){
     });
     $('generate-board').disabled=!ready; $('player-name').disabled=!ready; $('name-form').querySelector('button').disabled=!ready;
 }
-socket.on('connect',()=>{ $('connection').textContent='● Connected'; $('connection').classList.add('online'); socket.emit('join',token); });
+socket.on('connect',()=>{ $('connection').textContent='● Connected'; $('connection').classList.add('online'); token=getToken() || token; socket.emit('join',token); });
 socket.on('disconnect',()=>{ $('connection').textContent='● Disconnected'; $('connection').classList.remove('online'); render(); });
 socket.on('identity',data=>{myId=data.id; token=data.token; try{localStorage.setItem('bingo-player-token',token);}catch{} render();});
 socket.on('palette',data=>{colors=data;render();});
@@ -43,3 +57,12 @@ socket.on('gameList',games=>{ $('game-select').replaceChildren(); games.forEach(
 socket.on('state',data=>{if(data.revision!==state?.revision && data.gameId) $('game-select').value=data.gameId; state=data;render();});
 $('name-form').onsubmit=e=>{e.preventDefault();socket.emit('rename',$('player-name').value);$('player-name').blur();};
 $('generate-board').onclick=()=>{if(!state)return;const confirmed=state.claims.some(c=>c.length);if(confirmed&&!confirm('Generate a new board and reset everyone’s progress?'))return;socket.emit('generateBoard',{gameId:$('game-select').value,revision:state.revision,confirmed});};
+
+// Serialize first-time identity creation across tabs where Web Locks is available.
+async function startConnection(){
+    if(navigator.locks){
+        try { await navigator.locks.request(tokenKey,()=>{token=getToken();}); } catch {token=getToken();}
+    } else {token=getToken();}
+    socket.connect();
+}
+startConnection();

@@ -27,12 +27,13 @@ io.on('connection', socket => {
     socket.emit('palette',colors);
     socket.on('join', token => {
         if(socket.data.playerId) return;
-        let p = typeof token==='string' && [...players.values()].find(p=>p.token===token);
+        const validToken=typeof token==='string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(token);
+        let p = validToken && [...players.values()].find(p=>p.token===token);
         if(!p) {
             const color=Object.keys(colors).find(c=>![...players.values()].some(p=>p.color===c));
             if(!color) { socket.emit('notice','All ten player slots are occupied.'); return; }
             const id=randomUUID();
-            p={id,token:randomUUID(),name:`Player ${players.size+1}`,color,online:true};
+            p={id,token:validToken?token:randomUUID(),name:`Player ${players.size+1}`,color,online:true};
             players.set(id,p);
         }
         socket.data.playerId=p.id; p.online=true;
