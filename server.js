@@ -3,6 +3,7 @@ const http = require("http");
 const { Server } = require("socket.io");
 const path = require("path");
 const fs = require("fs");
+const { generateBoard } = require("./generator");
 
 const app = express();
 const server = http.createServer(app);
@@ -34,24 +35,6 @@ let boardGoals = Array.from(
 );
 
 const validColors = ["blue", "red", "green", "yellow"];
-
-function generateBoard(game) {
-    const goals = game.goals.map(goal => goal.name);
-
-    // Temporary test goals until we expand our goal pools
-    while (goals.length < 25) {
-        goals.push(`Test Goal ${goals.length + 1}`);
-    }
-
-    // Fisher-Yates shuffle
-    for (let i = goals.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-
-        [goals[i], goals[j]] = [goals[j], goals[i]];
-    }
-
-    return goals.slice(0, 25);
-}
 
 io.on("connection", (socket) => {
     console.log("Player connected:", socket.id);

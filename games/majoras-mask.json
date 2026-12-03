@@ -4,16 +4,1353 @@
     "platform": "Nintendo 64",
     "goals": [
         {
-            "name": "Obtain the Bunny Hood",
-            "difficulty": 1
+            "name": "Never obtain Bombchus",
+            "difficulty": 1,
+            "types": [
+                "restrict"
+            ]
         },
         {
-            "name": "Defeat Odolwa",
-            "difficulty": 2
+            "name": "Room Key",
+            "difficulty": 1,
+            "types": [
+                "delivery"
+            ]
         },
         {
-            "name": "Obtain the Goron Mask",
-            "difficulty": 2
+            "name": "Blast Mask",
+            "difficulty": 1,
+            "types": [
+                "allnight"
+            ]
+        },
+        {
+            "name": "No Shield",
+            "difficulty": 1,
+            "types": [
+                "mirror"
+            ]
+        },
+        {
+            "name": "Enter 4th Day",
+            "difficulty": 1,
+            "types": [
+                "end"
+            ]
+        },
+        {
+            "name": "Keaton Quiz HP",
+            "difficulty": 2,
+            "types": [
+                "delivery"
+            ]
+        },
+        {
+            "name": "Blank B Button (no sword)",
+            "difficulty": 2,
+            "types": [
+                "sword",
+                "epona"
+            ]
+        },
+        {
+            "name": "2 blank C-buttons",
+            "difficulty": 2,
+            "types": [
+                "delivery"
+            ]
+        },
+        {
+            "name": "Clear All 3 Chest Icons on Termina Field Map",
+            "difficulty": 2,
+            "types": [
+                "map"
+            ]
+        },
+        {
+            "name": "Rosa Sister's Happiness Seal",
+            "difficulty": 2,
+            "types": [
+                "notebook"
+            ]
+        },
+        {
+            "name": "??? Happiness Seal",
+            "difficulty": 2,
+            "types": [
+                "notebook",
+                "deed"
+            ]
+        },
+        {
+            "name": "Milk",
+            "difficulty": 3,
+            "types": [
+                "bottle",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Blue Potion",
+            "difficulty": 3,
+            "types": [
+                "bottle"
+            ]
+        },
+        {
+            "name": "20 Magic Beans",
+            "difficulty": 3,
+            "types": [
+                "slot",
+                "bean"
+            ]
+        },
+        {
+            "name": "Deku Playground HP",
+            "difficulty": 3,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "Chateau Romani",
+            "difficulty": 3,
+            "types": [
+                "delivery",
+                "bottle"
+            ]
+        },
+        {
+            "name": "Gibdo Mask",
+            "difficulty": 3,
+            "types": [
+                "mirror"
+            ]
+        },
+        {
+            "name": "Postman's Hat",
+            "difficulty": 3,
+            "types": [
+                "delivery"
+            ]
+        },
+        {
+            "name": "WFT Map and Compass",
+            "difficulty": 4,
+            "types": [
+                "wft",
+                "mc"
+            ]
+        },
+        {
+            "name": "Save Sun Mask",
+            "difficulty": 4,
+            "types": [
+                "couple"
+            ]
+        },
+        {
+            "name": "7 Masks",
+            "difficulty": 4,
+            "types": [
+                "mask"
+            ]
+        },
+        {
+            "name": "6 Happiness Seals",
+            "difficulty": 4,
+            "types": [
+                "notebook"
+            ]
+        },
+        {
+            "name": "All 5 Termina Grotto HPs",
+            "difficulty": 4,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "WFT Boss Key",
+            "difficulty": 4,
+            "types": [
+                "wft",
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Unlock Odolwa's Door",
+            "difficulty": 5,
+            "types": [
+                "wft",
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Pendant of Memories",
+            "difficulty": 5,
+            "types": [
+                "couple",
+                "slot"
+            ]
+        },
+        {
+            "name": "Bunny Hood",
+            "difficulty": 5,
+            "types": [
+                "ranch"
+            ]
+        },
+        {
+            "name": "Epona's Song",
+            "difficulty": 5,
+            "types": [
+                "song",
+                "epona",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Doggy Racetrack HP",
+            "difficulty": 5,
+            "types": [
+                "ranch"
+            ]
+        },
+        {
+            "name": "Postman Happiness Seal",
+            "difficulty": 5,
+            "types": [
+                "notebook",
+                "delivery",
+                "couple"
+            ]
+        },
+        {
+            "name": "10 WFT Fairies",
+            "difficulty": 5,
+            "types": [
+                "fairy",
+                "wft"
+            ]
+        },
+        {
+            "name": "Hookshot",
+            "difficulty": 6,
+            "types": [
+                "hook",
+                "fortress",
+                "stt",
+                "gbt"
+            ]
+        },
+        {
+            "name": "15 Oceanside Skulltula Tokens",
+            "difficulty": 6,
+            "types": [
+                "spider",
+                "wallet"
+            ]
+        },
+        {
+            "name": "Oceanside Spider House HP",
+            "difficulty": 6,
+            "types": [
+                "wallet"
+            ]
+        },
+        {
+            "name": "Song of Storms",
+            "difficulty": 6,
+            "types": [
+                "song",
+                "grave"
+            ]
+        },
+        {
+            "name": "Kill 2 Iron Knuckles",
+            "difficulty": 6,
+            "types": [
+                "song",
+                "grave"
+            ]
+        },
+        {
+            "name": "Razor Sword",
+            "difficulty": 6,
+            "types": [
+                "sword"
+            ]
+        },
+        {
+            "name": "Captain's Hat",
+            "difficulty": 6,
+            "types": [
+                "grave"
+            ]
+        },
+        {
+            "name": "Defeat Captain Keeta",
+            "difficulty": 6,
+            "types": [
+                "grave"
+            ]
+        },
+        {
+            "name": "Under 00:35 Epona Archery",
+            "difficulty": 7,
+            "types": [
+                "song",
+                "epona",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Seahorse",
+            "difficulty": 7,
+            "types": [
+                "picto",
+                "fortress",
+                "bottle"
+            ]
+        },
+        {
+            "name": "Ikana Castle HP",
+            "difficulty": 7,
+            "types": [
+                "castle"
+            ]
+        },
+        {
+            "name": "Marine Lab Fish HP",
+            "difficulty": 7,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "No Song of Soaring",
+            "difficulty": 7,
+            "types": [
+                "song",
+                "restrict",
+                "stt",
+                "istt"
+            ]
+        },
+        {
+            "name": "No Hidden Owl Statue",
+            "difficulty": 7,
+            "types": [
+                "restrict",
+                "stt",
+                "istt",
+                "0thday"
+            ]
+        },
+        {
+            "name": "Odolwa's Remains",
+            "difficulty": 7,
+            "types": [
+                "wft",
+                "remains"
+            ]
+        },
+        {
+            "name": "Open 2 Graves",
+            "difficulty": 7,
+            "types": [
+                "grave"
+            ]
+        },
+        {
+            "name": "Clear All 3 Chest Icons on Zora Cape Map",
+            "difficulty": 8,
+            "types": [
+                "hook",
+                "fortress",
+                "map"
+            ]
+        },
+        {
+            "name": "Biggest Quiver",
+            "difficulty": 8,
+            "types": [
+                "wft"
+            ]
+        },
+        {
+            "name": "Oath to Order",
+            "difficulty": 8,
+            "types": [
+                "song",
+                "remains"
+            ]
+        },
+        {
+            "name": "All Maps from Tingle",
+            "difficulty": 8,
+            "types": [
+                "map"
+            ]
+        },
+        {
+            "name": "Path to Snowhead HP",
+            "difficulty": 8,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "Open 8 WFT Chests",
+            "difficulty": 8,
+            "types": [
+                "wft"
+            ]
+        },
+        {
+            "name": "Goron Mask",
+            "difficulty": 8,
+            "types": [
+                "lens"
+            ]
+        },
+        {
+            "name": "Stone Mask",
+            "difficulty": 8,
+            "types": [
+                "lens"
+            ]
+        },
+        {
+            "name": "Rock Sirloin above head",
+            "difficulty": 9,
+            "types": [
+                "lens",
+                "end"
+            ]
+        },
+        {
+            "name": "Don Gero's Mask",
+            "difficulty": 9,
+            "types": [
+                "lens"
+            ]
+        },
+        {
+            "name": "Light Arrow",
+            "difficulty": 9,
+            "types": [
+                "elemental",
+                "stt",
+                "gfs"
+            ]
+        },
+        {
+            "name": "STT Map and Compass",
+            "difficulty": 9,
+            "types": [
+                "stt",
+                "mc"
+            ]
+        },
+        {
+            "name": "2 Unused STT Small Keys",
+            "difficulty": 9,
+            "types": [
+                "stt",
+                "gfs"
+            ]
+        },
+        {
+            "name": "Pictograph of Dancing Redead",
+            "difficulty": 10,
+            "types": [
+                "picto",
+                "mirror"
+            ]
+        },
+        {
+            "name": "Unbar 5 doors in the Well",
+            "difficulty": 10,
+            "types": [
+                "mirror"
+            ]
+        },
+        {
+            "name": "Ghost Hut HP",
+            "difficulty": 10,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "5 STT Fairies",
+            "difficulty": 10,
+            "types": [
+                "stt",
+                "gistt",
+                "gfs"
+            ]
+        },
+        {
+            "name": "Open Chest of Magic Beans",
+            "difficulty": 10,
+            "types": [
+                "bean",
+                "stt",
+                "istt",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Press 3 STT Yellow Floor Switches",
+            "difficulty": 10,
+            "types": [
+                "stt",
+                "istt",
+                "gistt"
+            ]
+        },
+        {
+            "name": "4 Business Scrub HPs",
+            "difficulty": 11,
+            "types": [
+                "heart",
+                "scrub",
+                "deed"
+            ]
+        },
+        {
+            "name": "Pinnacle Rock HP",
+            "difficulty": 11,
+            "types": [
+                "picto",
+                "fortress"
+            ]
+        },
+        {
+            "name": "Giant Wallet",
+            "difficulty": 11,
+            "types": [
+                "wallet",
+                "spider"
+            ]
+        },
+        {
+            "name": "500 Rupees in Wallet",
+            "difficulty": 11,
+            "types": [
+                "wallet",
+                "spider"
+            ]
+        },
+        {
+            "name": "Exactly 333 Rupees in Wallet",
+            "difficulty": 11,
+            "types": [
+                "wallet",
+                "spider"
+            ]
+        },
+        {
+            "name": "Bottled Deku Princess",
+            "difficulty": 11,
+            "types": [
+                "wft",
+                "remains"
+            ]
+        },
+        {
+            "name": "Normal Poe",
+            "difficulty": 11,
+            "types": [
+                "stt",
+                "istt",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Giant's Mask",
+            "difficulty": 11,
+            "types": [
+                "stt",
+                "istt",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Mask of Truth",
+            "difficulty": 12,
+            "types": [
+                "spider"
+            ]
+        },
+        {
+            "name": "Both Shooting Gallery HPs",
+            "difficulty": 12,
+            "types": [
+                "heart",
+                "wft"
+            ]
+        },
+        {
+            "name": "Couple's Mask",
+            "difficulty": 12,
+            "types": [
+                "couple"
+            ]
+        },
+        {
+            "name": "Circus Leader's Mask",
+            "difficulty": 12,
+            "types": [
+                "mask",
+                "notebook"
+            ]
+        },
+        {
+            "name": "Gold Rupee from Ikana Business Scrub",
+            "difficulty": 12,
+            "types": [
+                "scrub",
+                "deed"
+            ]
+        },
+        {
+            "name": "Biggest Bomb Bag",
+            "difficulty": 12,
+            "types": [
+                "scrub",
+                "lens"
+            ]
+        },
+        {
+            "name": "6 Hearts (no dupe)",
+            "difficulty": 12,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "1000 Rupees in Bank",
+            "difficulty": 12,
+            "types": [
+                "wallet"
+            ]
+        },
+        {
+            "name": "Pirate's Fortress HP",
+            "difficulty": 12,
+            "types": [
+                "fortress"
+            ]
+        },
+        {
+            "name": "Get STT Wizrobe Stray Fairy",
+            "difficulty": 12,
+            "types": [
+                "stt",
+                "istt",
+                "gistt"
+            ]
+        },
+        {
+            "name": "STT Boss Key",
+            "difficulty": 12,
+            "types": [
+                "stt",
+                "istt",
+                "bosskey",
+                "gistt"
+            ]
+        },
+        {
+            "name": "10 Happiness Seals",
+            "difficulty": 13,
+            "types": [
+                "notebook"
+            ]
+        },
+        {
+            "name": "Great Spin",
+            "difficulty": 13,
+            "types": [
+                "fairy",
+                "wft"
+            ]
+        },
+        {
+            "name": "Lullaby Intro",
+            "difficulty": 13,
+            "types": [
+                "lens",
+                "song"
+            ]
+        },
+        {
+            "name": "All Top Row Songs",
+            "difficulty": 13,
+            "types": [
+                "song",
+                "grave",
+                "epona"
+            ]
+        },
+        {
+            "name": "Garo Mask",
+            "difficulty": 13,
+            "types": [
+                "ranch",
+                "epona"
+            ]
+        },
+        {
+            "name": "Unlock Twinmold's Door",
+            "difficulty": 13,
+            "types": [
+                "dungeon",
+                "stt",
+                "istt",
+                "bosskey",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Twinmold's Remains",
+            "difficulty": 13,
+            "types": [
+                "dungeon",
+                "stt",
+                "istt",
+                "remains",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Kill 3 Dinolfos",
+            "difficulty": 13,
+            "types": [
+                "elemental",
+                "gbt"
+            ]
+        },
+        {
+            "name": "Open 2 Well Chests",
+            "difficulty": 14,
+            "types": [
+                "mirror"
+            ]
+        },
+        {
+            "name": "Open 11 Pirate's Fortress area Chests",
+            "difficulty": 14,
+            "types": [
+                "fortress",
+                "hook"
+            ]
+        },
+        {
+            "name": "Goron Lullaby",
+            "difficulty": 14,
+            "types": [
+                "lens",
+                "song"
+            ]
+        },
+        {
+            "name": "Powder Keg",
+            "difficulty": 14,
+            "types": [
+                "lens"
+            ]
+        },
+        {
+            "name": "Defeat Garo Ninja",
+            "difficulty": 14,
+            "types": [
+                "epona"
+            ]
+        },
+        {
+            "name": "Romani's Mask",
+            "difficulty": 14,
+            "types": [
+                "ranch"
+            ]
+        },
+        {
+            "name": "10 STT Fairies",
+            "difficulty": 14,
+            "types": [
+                "stt",
+                "istt",
+                "gistt",
+                "gfs"
+            ]
+        },
+        {
+            "name": "All-Night Mask",
+            "difficulty": 15,
+            "types": [
+                "allnight",
+                "spider",
+                "wallet"
+            ]
+        },
+        {
+            "name": "10 Masks",
+            "difficulty": 15,
+            "types": [
+                "mask"
+            ]
+        },
+        {
+            "name": "Romani Happiness Seal",
+            "difficulty": 15,
+            "types": [
+                "notebook",
+                "epona"
+            ]
+        },
+        {
+            "name": "Big Poe",
+            "difficulty": 15,
+            "types": [
+                "grave"
+            ]
+        },
+        {
+            "name": "3 Real Bottles (no dupe)",
+            "difficulty": 15,
+            "types": [
+                "bottle"
+            ]
+        },
+        {
+            "name": "Column of 4 Masks",
+            "difficulty": 15,
+            "types": [
+                "mask"
+            ]
+        },
+        {
+            "name": "Grow 8 Bean Plants",
+            "difficulty": 15,
+            "types": [
+                "bean"
+            ]
+        },
+        {
+            "name": "45 Skulltula Tokens",
+            "difficulty": 15,
+            "types": [
+                "spider",
+                "wallet"
+            ]
+        },
+        {
+            "name": "Explode Hole in Ikana Castle Ceiling",
+            "difficulty": 15,
+            "types": [
+                "lens",
+                "castle"
+            ]
+        },
+        {
+            "name": "Kill 2 Wizrobes",
+            "difficulty": 15,
+            "types": [
+                "elemental",
+                "gbt"
+            ]
+        },
+        {
+            "name": "Captain's Hat, Gibdo Mask, and Garo Mask",
+            "difficulty": 16,
+            "types": [
+                "mask",
+                "grave",
+                "epona"
+            ]
+        },
+        {
+            "name": "Row of 6 Masks",
+            "difficulty": 16,
+            "types": [
+                "mask"
+            ]
+        },
+        {
+            "name": "Red, Green, and Blue Potions",
+            "difficulty": 16,
+            "types": [
+                "bottle"
+            ]
+        },
+        {
+            "name": "12 Masks",
+            "difficulty": 16,
+            "types": [
+                "mask"
+            ]
+        },
+        {
+            "name": "3 Bottom Row Songs",
+            "difficulty": 16,
+            "types": [
+                "song"
+            ]
+        },
+        {
+            "name": "All 3 Tourist Center Area HPs",
+            "difficulty": 17,
+            "types": [
+                "heart",
+                "picto",
+                "remains",
+                "wft"
+            ]
+        },
+        {
+            "name": "Diagonal of 4 Item Slots",
+            "difficulty": 17,
+            "types": [
+                "slot",
+                "bottle"
+            ]
+        },
+        {
+            "name": "Mask of Scents",
+            "difficulty": 17,
+            "types": [
+                "wft",
+                "remains"
+            ]
+        },
+        {
+            "name": "Magical Mushroom",
+            "difficulty": 17,
+            "types": [
+                "wft",
+                "remains"
+            ]
+        },
+        {
+            "name": "SHT Map and Compass",
+            "difficulty": 17,
+            "types": [
+                "sht",
+                "mc",
+                "gsht"
+            ]
+        },
+        {
+            "name": "Fire Arrow",
+            "difficulty": 17,
+            "types": [
+                "sht",
+                "elemental",
+                "gsht"
+            ]
+        },
+        {
+            "name": "SHT Boss Key",
+            "difficulty": 17,
+            "types": [
+                "sht",
+                "bosskey",
+                "gsht"
+            ]
+        },
+        {
+            "name": "5 East Clock Town HPs",
+            "difficulty": 17,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "New Wave Bossa Nova",
+            "difficulty": 17,
+            "types": [
+                "song",
+                "fortress",
+                "gbt",
+                "gsht",
+                "gistt"
+            ]
+        },
+        {
+            "name": "10 SHT Fairies",
+            "difficulty": 17,
+            "types": [
+                "sht",
+                "gsht"
+            ]
+        },
+        {
+            "name": "7 Hearts (no dupe)",
+            "difficulty": 18,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "Mirror Shield",
+            "difficulty": 18,
+            "types": [
+                "mirror"
+            ]
+        },
+        {
+            "name": "12 Item Slots",
+            "difficulty": 18,
+            "types": [
+                "slot",
+                "bottle"
+            ]
+        },
+        {
+            "name": "3 Unused SHT Small Keys",
+            "difficulty": 18,
+            "types": [
+                "sht",
+                "gsht"
+            ]
+        },
+        {
+            "name": "Unlock Goht's Door",
+            "difficulty": 18,
+            "types": [
+                "sht",
+                "bosskey",
+                "gsht"
+            ]
+        },
+        {
+            "name": "4 Total Unused Small Keys",
+            "difficulty": 18,
+            "types": [
+                "sht",
+                "gsht"
+            ]
+        },
+        {
+            "name": "2 Elemental Arrows",
+            "difficulty": 18,
+            "types": [
+                "elemental"
+            ]
+        },
+        {
+            "name": "3 Temple Compasses",
+            "difficulty": 18,
+            "types": [
+                "mc"
+            ]
+        },
+        {
+            "name": "2 Temple Maps and Compasses",
+            "difficulty": 18,
+            "types": [
+                "mc"
+            ]
+        },
+        {
+            "name": "Beaver Bottle",
+            "difficulty": 18,
+            "types": [
+                "hook",
+                "bottle"
+            ]
+        },
+        {
+            "name": "4 Real Bottles (no dupe)",
+            "difficulty": 19,
+            "types": [
+                "bottle"
+            ]
+        },
+        {
+            "name": "2 Boss Keys",
+            "difficulty": 19,
+            "types": [
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Gorman Brother's Happiness Seal",
+            "difficulty": 19,
+            "types": [
+                "notebook",
+                "epona",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Goht's Remains",
+            "difficulty": 19,
+            "types": [
+                "sht",
+                "remains",
+                "gsht"
+            ]
+        },
+        {
+            "name": "All Notebook Pictures",
+            "difficulty": 20,
+            "types": [
+                "notebook"
+            ]
+        },
+        {
+            "name": "Beaver HP",
+            "difficulty": 20,
+            "types": [
+                "hook",
+                "bottle"
+            ]
+        },
+        {
+            "name": "Curiosity Shop Owner Happiness Seal",
+            "difficulty": 20,
+            "types": [
+                "notebook",
+                "allnight",
+                "spider"
+            ]
+        },
+        {
+            "name": "Hit All 10 Owl Statues",
+            "difficulty": 20,
+            "types": [
+                "hook",
+                "stt"
+            ]
+        },
+        {
+            "name": "20 Total Stray Fairies",
+            "difficulty": 20,
+            "types": [
+                "fairy"
+            ]
+        },
+        {
+            "name": "7 Songs",
+            "difficulty": 21,
+            "types": [
+                "song"
+            ]
+        },
+        {
+            "name": "10 Unique Bottle Contents",
+            "difficulty": 21,
+            "types": [
+                "bottle"
+            ]
+        },
+        {
+            "name": "14 Masks",
+            "difficulty": 21,
+            "types": [
+                "mask"
+            ]
+        },
+        {
+            "name": "Remove All Blocks from SHT Pillar",
+            "difficulty": 21,
+            "types": [
+                "lens",
+                "sht",
+                "gsht"
+            ]
+        },
+        {
+            "name": "Clear 3 Chest Icons on Mountain Village Maps",
+            "difficulty": 21,
+            "types": [
+                "sht",
+                "remains",
+                "map",
+                "gsht"
+            ]
+        },
+        {
+            "name": "GBT Map and Compass",
+            "difficulty": 21,
+            "types": [
+                "dungeon",
+                "gbt",
+                "mc",
+                "gsht",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Open 10 SHT Chests",
+            "difficulty": 22,
+            "types": [
+                "sht",
+                "gsht"
+            ]
+        },
+        {
+            "name": "2 Boss Remains",
+            "difficulty": 22,
+            "types": [
+                "remains"
+            ]
+        },
+        {
+            "name": "Open 5 GBT Chests",
+            "difficulty": 22,
+            "types": [
+                "dungeon",
+                "gbt",
+                "gsht",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Destroy 15 SHT Ice Blocks",
+            "difficulty": 22,
+            "types": [
+                "sht",
+                "elemental",
+                "gsht"
+            ]
+        },
+        {
+            "name": "3 Temple Maps and Compasses",
+            "difficulty": 22,
+            "types": [
+                "mc"
+            ]
+        },
+        {
+            "name": "Gyorg's Remains",
+            "difficulty": 23,
+            "types": [
+                "dungeon",
+                "gbt",
+                "remains",
+                "gsht",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Elegy of Emptiness",
+            "difficulty": 23,
+            "types": [
+                "song",
+                "mirror",
+                "castle"
+            ]
+        },
+        {
+            "name": "Double Magic",
+            "difficulty": 23,
+            "types": [
+                "sht",
+                "lens"
+            ]
+        },
+        {
+            "name": "Gold Dust",
+            "difficulty": 23,
+            "types": [
+                "dungeon",
+                "sht",
+                "remains",
+                "bottle",
+                "gsht"
+            ]
+        },
+        {
+            "name": "3 Boss Keys",
+            "difficulty": 23,
+            "types": [
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Change GBT Water Direction",
+            "difficulty": 24,
+            "types": [
+                "dungeon",
+                "gbt",
+                "gsht",
+                "gistt"
+            ]
+        },
+        {
+            "name": "8 Hearts (no dupe)",
+            "difficulty": 24,
+            "types": [
+                "heart"
+            ]
+        },
+        {
+            "name": "Cremia's Reward(hug or 200 rupees)",
+            "difficulty": 24,
+            "types": [
+                "ranch",
+                "0thday"
+            ]
+        },
+        {
+            "name": "2 Temple Maps, Compasses, and Boss Keys",
+            "difficulty": 24,
+            "types": [
+                "mc",
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Ice Arrow",
+            "difficulty": 25,
+            "types": [
+                "dungeon",
+                "elemental",
+                "gbt",
+                "gsht",
+                "gistt"
+            ]
+        },
+        {
+            "name": "Gilded Sword",
+            "difficulty": 25,
+            "types": [
+                "dungeon",
+                "sword",
+                "sht",
+                "remains"
+            ]
+        },
+        {
+            "name": "30 Total Stray Fairies",
+            "difficulty": 25,
+            "types": [
+                "dungeon",
+                "fairy"
+            ]
+        },
+        {
+            "name": "2 Great Fairy Rewards",
+            "difficulty": 25,
+            "types": [
+                "gfairy"
+            ]
+        },
+        {
+            "name": "Great Fairy's Sword",
+            "difficulty": 25,
+            "types": [
+                "gfs",
+                "gfairy",
+                "gbt"
+            ]
         }
     ]
 }
