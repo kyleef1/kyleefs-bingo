@@ -1,23 +1,23 @@
 {
-  "name": "oot-switch2-bingo",
+  "name": "kyleefs-bingo",
   "version": "1.0.0",
-  "description": "Multiplayer bingo generator for Ocarina of Time on Switch 2",
-  "main": "index.js",
+  "description": "Multiplayer bingo generator",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kyleef1/oot-switch2-bingo.git"
+    "url": "git+https://github.com/kyleef1/kyleefs-bingo.git"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/kyleef1/oot-switch2-bingo/issues"
+    "url": "https://github.com/kyleef1/kyleefs-bingo/issues"
   },
-  "homepage": "https://github.com/kyleef1/oot-switch2-bingo#readme",
+  "homepage": "https://github.com/kyleef1/kyleefs-bingo#readme",
   "dependencies": {
     "express": "^5.3.0",
     "socket.io": "^4.8.4"
