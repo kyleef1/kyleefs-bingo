@@ -4,6 +4,7 @@ const board = document.getElementById("board");
 const progress = document.getElementById("progress");
 const colorSelect = document.getElementById("player-color");
 const scores = document.getElementById("scores");
+const gameSelect = document.getElementById("game-select");
 
 const colors = {
     blue: "#3478c7",
@@ -74,3 +75,32 @@ socket.on("boardUpdate", (boardState) => {
 });
 
 colorSelect.addEventListener("change", renderBoard);
+
+socket.on("gameList", (games) => {
+    gameSelect.innerHTML = "";
+
+    games.forEach(game => {
+        const option = document.createElement("option");
+
+        option.value = game.id;
+        option.textContent = `${game.name} (${game.platform})`;
+
+        gameSelect.appendChild(option);
+    });
+});
+
+const generateButton = document.getElementById("generate-board");
+
+generateButton.addEventListener("click", () => {
+    socket.emit("generateBoard", gameSelect.value);
+});
+
+socket.on("goalsUpdate", (data) => {
+    if (data.gameId) {
+        gameSelect.value = data.gameId;
+    }
+
+    data.goals.forEach((goal, index) => {
+        squares[index].textContent = goal;
+    });
+});

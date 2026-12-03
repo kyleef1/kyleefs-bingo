@@ -1,0 +1,19 @@
+{
+    "id": "majoras-mask",
+    "name": "Majora's Mask",
+    "platform": "Nintendo 64",
+    "goals": [
+        {
+            "name": "Obtain the Bunny Hood",
+            "difficulty": 1
+        },
+        {
+            "name": "Defeat Odolwa",
+            "difficulty": 2
+        },
+        {
+            "name": "Obtain the Goron Mask",
+            "difficulty": 2
+        }
+    ]
+}

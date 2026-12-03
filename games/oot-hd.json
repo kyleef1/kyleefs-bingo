@@ -1,0 +1,19 @@
+{
+    "id": "oot-hd",
+    "name": "Ocarina of Time HD",
+    "platform": "Nintendo Switch 2",
+    "goals": [
+        {
+            "name": "Obtain 3 Bottles",
+            "difficulty": 3
+        },
+        {
+            "name": "Obtain Iron Boots",
+            "difficulty": 3
+        },
+        {
+            "name": "Collect 20 Gold Skulltulas",
+            "difficulty": 2
+        }
+    ]
+}
