@@ -29,7 +29,7 @@ function render(){
         const cs=claims.filter(id=>byId.has(id)); cs.forEach(id=>counts[id]++);
         const b=squares[i]; b.textContent=state.goals[i]; b.disabled=!ready || !state.gameId;
         const shades=cs.map(id=>colors[byId.get(id).color] || '#555');
-        b.style.background=shades.length===0?'':shades.length===1?shades[0]:`linear-gradient(90deg, ${shades.map((c,j)=>`${c} ${j*100/shades.length}% ${(j+1)*100/shades.length}%`).join(', ')})`;
+        b.style.background=shades.length===0?'':shades.length===1?shades[0]:`linear-gradient(135deg, ${shades.map((c,j)=>`${c} ${j*100/shades.length}% ${(j+1)*100/shades.length}%`).join(', ')})`;
         b.setAttribute('aria-pressed',String(cs.includes(myId))); b.title=cs.map(id=>byId.get(id).name).join(', ');
     });
     $('progress').textContent=`${counts[myId]||0} / 25 completed`;

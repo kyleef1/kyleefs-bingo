@@ -4,16 +4,2740 @@
     "platform": "Nintendo Switch 2",
     "goals": [
         {
-            "name": "Obtain 3 Bottles",
-            "difficulty": 3
+            "name": "Obtain the Fairy Ocarina",
+            "difficulty": 1,
+            "types": [
+                "ocarina",
+                "woods"
+            ]
         },
         {
-            "name": "Obtain Iron Boots",
-            "difficulty": 3
+            "name": "Obtain the Weird Egg",
+            "difficulty": 1,
+            "types": [
+                "castle"
+            ]
         },
         {
-            "name": "Collect 20 Gold Skulltulas",
-            "difficulty": 2
+            "name": "Defeat a Business Scrub",
+            "difficulty": 1,
+            "types": [
+                "scrub",
+                "combat"
+            ]
+        },
+        {
+            "name": "Purchase an Item from a Business Scrub",
+            "difficulty": 1,
+            "types": [
+                "scrub"
+            ]
+        },
+        {
+            "name": "Read All 4 Gossip Stones Outside the Temple of Time",
+            "difficulty": 1,
+            "types": [
+                "castle",
+                "gossip"
+            ]
+        },
+        {
+            "name": "Hylian Shield",
+            "difficulty": 2,
+            "types": [
+                "shield"
+            ]
+        },
+        {
+            "name": "Obtain the Free Hylian Shield from the Graveyard",
+            "difficulty": 2,
+            "types": [
+                "shield"
+            ]
+        },
+        {
+            "name": "Fairy Slingshot",
+            "difficulty": 2,
+            "types": [
+                "deku",
+                "slingshot"
+            ]
+        },
+        {
+            "name": "Wake Up Talon at Hyrule Castle",
+            "difficulty": 2,
+            "types": [
+                "castle"
+            ]
+        },
+        {
+            "name": "Buy a Magic Bean",
+            "difficulty": 2,
+            "types": [
+                "beans",
+                "river"
+            ]
+        },
+        {
+            "name": "Obtain the Kakariko Cucco Bottle",
+            "difficulty": 2,
+            "types": [
+                "bottle",
+                "kakariko"
+            ]
+        },
+        {
+            "name": "Deku Tree Map and Compass",
+            "difficulty": 2,
+            "types": [
+                "deku",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Zelda's Lullaby",
+            "difficulty": 3,
+            "types": [
+                "song",
+                "castle"
+            ]
+        },
+        {
+            "name": "Bottle of Bugs",
+            "difficulty": 3,
+            "types": [
+                "bottle",
+                "bugs"
+            ]
+        },
+        {
+            "name": "Bottled Fish",
+            "difficulty": 3,
+            "types": [
+                "bottle",
+                "fish"
+            ]
+        },
+        {
+            "name": "Bottle of Lon Lon Milk",
+            "difficulty": 3,
+            "types": [
+                "bottle",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Lon Lon Ranch Heart Piece",
+            "difficulty": 3,
+            "types": [
+                "hp",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Lost Woods Skull Kid Heart Piece",
+            "difficulty": 3,
+            "types": [
+                "hp",
+                "woods"
+            ]
+        },
+        {
+            "name": "Richard the Dog Heart Piece",
+            "difficulty": 3,
+            "types": [
+                "hp",
+                "market"
+            ]
+        },
+        {
+            "name": "Kakariko Rooftop Heart Piece",
+            "difficulty": 3,
+            "types": [
+                "hp",
+                "kakariko"
+            ]
+        },
+        {
+            "name": "5 Gold Skulltula Tokens",
+            "difficulty": 3,
+            "types": [
+                "skull"
+            ]
+        },
+        {
+            "name": "Kokiri's Emerald",
+            "difficulty": 3,
+            "types": [
+                "deku",
+                "stones"
+            ]
+        },
+        {
+            "name": "Obtain Zelda's Letter",
+            "difficulty": 3,
+            "types": [
+                "castle",
+                "song"
+            ]
+        },
+        {
+            "name": "Obtain the Lon Lon Ranch Bottle",
+            "difficulty": 3,
+            "types": [
+                "bottle",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Defeat Queen Gohma Without Taking Damage",
+            "difficulty": 3,
+            "types": [
+                "deku",
+                "combat"
+            ]
+        },
+        {
+            "name": "Deku Stick Upgrade",
+            "difficulty": 4,
+            "types": [
+                "sticks",
+                "scrub"
+            ]
+        },
+        {
+            "name": "20 Deku Sticks",
+            "difficulty": 4,
+            "types": [
+                "sticks",
+                "scrub"
+            ]
+        },
+        {
+            "name": "Epona's Song",
+            "difficulty": 4,
+            "types": [
+                "song",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Saria's Song",
+            "difficulty": 4,
+            "types": [
+                "song",
+                "woods"
+            ]
+        },
+        {
+            "name": "Sun's Song",
+            "difficulty": 4,
+            "types": [
+                "song",
+                "graveyard"
+            ]
+        },
+        {
+            "name": "40 Slingshot Seeds",
+            "difficulty": 4,
+            "types": [
+                "slingshot",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Bottled Fairy",
+            "difficulty": 4,
+            "types": [
+                "bottle",
+                "fairy"
+            ]
+        },
+        {
+            "name": "Bottle of Red Potion",
+            "difficulty": 4,
+            "types": [
+                "bottle",
+                "potion"
+            ]
+        },
+        {
+            "name": "5 Hearts",
+            "difficulty": 4,
+            "types": [
+                "hearts"
+            ]
+        },
+        {
+            "name": "Lost Woods Ocarina Memory Game Heart Piece",
+            "difficulty": 4,
+            "types": [
+                "hp",
+                "woods"
+            ]
+        },
+        {
+            "name": "Graveyard Dampe Digging Heart Piece",
+            "difficulty": 4,
+            "types": [
+                "hp",
+                "graveyard"
+            ]
+        },
+        {
+            "name": "Zora's River Cucco Heart Piece",
+            "difficulty": 4,
+            "types": [
+                "hp",
+                "river"
+            ]
+        },
+        {
+            "name": "All Deku Tree Skulltulas",
+            "difficulty": 4,
+            "types": [
+                "skull",
+                "deku"
+            ]
+        },
+        {
+            "name": "Perfect Child Shooting Gallery",
+            "difficulty": 4,
+            "types": [
+                "slingshot",
+                "market"
+            ]
+        },
+        {
+            "name": "Fairy Ocarina and 3 Songs",
+            "difficulty": 4,
+            "types": [
+                "song",
+                "ocarina"
+            ]
+        },
+        {
+            "name": "Obtain the 40 Bullet Bag Upgrade",
+            "difficulty": 4,
+            "types": [
+                "slingshot",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Obtain the Goron's Bracelet",
+            "difficulty": 4,
+            "types": [
+                "goron"
+            ]
+        },
+        {
+            "name": "Win Both Lost Woods Minigames",
+            "difficulty": 4,
+            "types": [
+                "woods",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Deku Nut Upgrade",
+            "difficulty": 5,
+            "types": [
+                "nuts",
+                "scrub"
+            ]
+        },
+        {
+            "name": "Bomb Bag",
+            "difficulty": 5,
+            "types": [
+                "dodongo",
+                "bombs"
+            ]
+        },
+        {
+            "name": "2 Bottles",
+            "difficulty": 5,
+            "types": [
+                "bottle"
+            ]
+        },
+        {
+            "name": "Bottle of Green Potion",
+            "difficulty": 5,
+            "types": [
+                "bottle",
+                "potion"
+            ]
+        },
+        {
+            "name": "Zora's River Pillar Heart Piece",
+            "difficulty": 5,
+            "types": [
+                "hp",
+                "river"
+            ]
+        },
+        {
+            "name": "Zora's Domain Torch Heart Piece",
+            "difficulty": 5,
+            "types": [
+                "hp",
+                "zora"
+            ]
+        },
+        {
+            "name": "Lake Hylia Fishing Heart Piece",
+            "difficulty": 5,
+            "types": [
+                "hp",
+                "lake",
+                "fishing"
+            ]
+        },
+        {
+            "name": "Gerudo Valley Waterfall Heart Piece",
+            "difficulty": 5,
+            "types": [
+                "hp",
+                "valley"
+            ]
+        },
+        {
+            "name": "Gerudo Valley Crate Heart Piece",
+            "difficulty": 5,
+            "types": [
+                "hp",
+                "valley"
+            ]
+        },
+        {
+            "name": "Sell the Keaton Mask",
+            "difficulty": 5,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the Silver Scale",
+            "difficulty": 5,
+            "types": [
+                "scale",
+                "zora"
+            ]
+        },
+        {
+            "name": "Open the Lost Woods to Goron City Shortcut",
+            "difficulty": 5,
+            "types": [
+                "woods",
+                "goron",
+                "bombs"
+            ]
+        },
+        {
+            "name": "Both Lost Woods Heart Pieces",
+            "difficulty": 5,
+            "types": [
+                "hp",
+                "woods"
+            ]
+        },
+        {
+            "name": "Hylian Shield and 5 Hearts",
+            "difficulty": 5,
+            "types": [
+                "shield",
+                "hearts"
+            ]
+        },
+        {
+            "name": "Fairy Slingshot and 20 Deku Sticks",
+            "difficulty": 5,
+            "types": [
+                "slingshot",
+                "sticks"
+            ]
+        },
+        {
+            "name": "Catch Bugs from 3 Different Locations",
+            "difficulty": 5,
+            "types": [
+                "bottle",
+                "bugs"
+            ]
+        },
+        {
+            "name": "Play Zelda's Lullaby for the Frogs",
+            "difficulty": 5,
+            "types": [
+                "river",
+                "song"
+            ]
+        },
+        {
+            "name": "Biggest Bullet Bag",
+            "difficulty": 6,
+            "types": [
+                "slingshot",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Magic Meter",
+            "difficulty": 6,
+            "types": [
+                "magic"
+            ]
+        },
+        {
+            "name": "Adult's Wallet",
+            "difficulty": 6,
+            "types": [
+                "wallet",
+                "skull"
+            ]
+        },
+        {
+            "name": "200 Rupees",
+            "difficulty": 6,
+            "types": [
+                "wallet",
+                "skull"
+            ]
+        },
+        {
+            "name": "Goron City Spinning Pot Heart Piece",
+            "difficulty": 6,
+            "types": [
+                "hp",
+                "goron",
+                "bombs"
+            ]
+        },
+        {
+            "name": "10 Gold Skulltula Tokens",
+            "difficulty": 6,
+            "types": [
+                "skull"
+            ]
+        },
+        {
+            "name": "Sell the Skull Mask",
+            "difficulty": 6,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Stop the Rolling Goron as Child",
+            "difficulty": 6,
+            "types": [
+                "goron",
+                "bombs"
+            ]
+        },
+        {
+            "name": "Plant 3 Magic Beans",
+            "difficulty": 6,
+            "types": [
+                "beans"
+            ]
+        },
+        {
+            "name": "Obtain Ruto's Letter",
+            "difficulty": 6,
+            "types": [
+                "bottle",
+                "zora"
+            ]
+        },
+        {
+            "name": "Deliver Ruto's Letter to King Zora",
+            "difficulty": 6,
+            "types": [
+                "bottle",
+                "zora"
+            ]
+        },
+        {
+            "name": "Collect Milk from 3 Different Cows",
+            "difficulty": 6,
+            "types": [
+                "bottle",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Both Gerudo Valley Heart Pieces",
+            "difficulty": 6,
+            "types": [
+                "hp",
+                "valley"
+            ]
+        },
+        {
+            "name": "Dodongo's Cavern Map and Compass",
+            "difficulty": 6,
+            "types": [
+                "dodongo",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Defeat Both Lizalfos Encounters in Dodongo's Cavern",
+            "difficulty": 6,
+            "types": [
+                "dodongo",
+                "combat"
+            ]
+        },
+        {
+            "name": "Obtain 2 Different Masks",
+            "difficulty": 6,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Release Bugs into 3 Magic Bean Soil Patches",
+            "difficulty": 6,
+            "types": [
+                "bugs",
+                "beans",
+                "skull"
+            ]
+        },
+        {
+            "name": "Purchase 3 Items from Different Business Scrubs",
+            "difficulty": 6,
+            "types": [
+                "scrub"
+            ]
+        },
+        {
+            "name": "Both Deku Stick Upgrades",
+            "difficulty": 7,
+            "types": [
+                "sticks",
+                "scrub"
+            ]
+        },
+        {
+            "name": "30 Deku Sticks",
+            "difficulty": 7,
+            "types": [
+                "sticks",
+                "scrub"
+            ]
+        },
+        {
+            "name": "Din's Fire",
+            "difficulty": 7,
+            "types": [
+                "magic",
+                "spell"
+            ]
+        },
+        {
+            "name": "30 Bombs",
+            "difficulty": 7,
+            "types": [
+                "bombs",
+                "minigame"
+            ]
+        },
+        {
+            "name": "6 Hearts",
+            "difficulty": 7,
+            "types": [
+                "hearts"
+            ]
+        },
+        {
+            "name": "Market Bombchu Bowling Heart Piece",
+            "difficulty": 7,
+            "types": [
+                "hp",
+                "market",
+                "bombchu"
+            ]
+        },
+        {
+            "name": "Kakariko Cow Heart Piece",
+            "difficulty": 7,
+            "types": [
+                "hp",
+                "kakariko"
+            ]
+        },
+        {
+            "name": "Death Mountain Trail Heart Piece",
+            "difficulty": 7,
+            "types": [
+                "hp",
+                "mountain"
+            ]
+        },
+        {
+            "name": "Goron's Ruby",
+            "difficulty": 7,
+            "types": [
+                "dodongo",
+                "stones"
+            ]
+        },
+        {
+            "name": "All Lon Lon Ranch Skulltulas",
+            "difficulty": 7,
+            "types": [
+                "skull",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Sell the Spooky Mask",
+            "difficulty": 7,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the 30 Bomb Bag Upgrade",
+            "difficulty": 7,
+            "types": [
+                "bombs",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Win Bombchu Bowling's Bomb Bag Prize",
+            "difficulty": 7,
+            "types": [
+                "bombs",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Bomb Bag and Silver Scale",
+            "difficulty": 7,
+            "types": [
+                "bombs",
+                "scale"
+            ]
+        },
+        {
+            "name": "2 Bottles and 200 Rupees",
+            "difficulty": 7,
+            "types": [
+                "bottle",
+                "wallet"
+            ]
+        },
+        {
+            "name": "20 Bombchus",
+            "difficulty": 8,
+            "types": [
+                "bombchu"
+            ]
+        },
+        {
+            "name": "10 Magic Beans",
+            "difficulty": 8,
+            "types": [
+                "beans",
+                "rupees"
+            ]
+        },
+        {
+            "name": "3 Dungeon Maps",
+            "difficulty": 8,
+            "types": [
+                "maps"
+            ]
+        },
+        {
+            "name": "All Dodongo's Cavern Skulltulas",
+            "difficulty": 8,
+            "types": [
+                "skull",
+                "dodongo"
+            ]
+        },
+        {
+            "name": "3 Heart Pieces in Kakariko Village",
+            "difficulty": 8,
+            "types": [
+                "hp",
+                "kakariko"
+            ]
+        },
+        {
+            "name": "All Lon Lon Ranch Skulltulas and Heart Piece",
+            "difficulty": 8,
+            "types": [
+                "ranch",
+                "skull",
+                "hp"
+            ]
+        },
+        {
+            "name": "Magic Meter and 6 Hearts",
+            "difficulty": 8,
+            "types": [
+                "magic",
+                "hearts"
+            ]
+        },
+        {
+            "name": "Biggest Bomb Bag",
+            "difficulty": 9,
+            "types": [
+                "bombs",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Boomerang",
+            "difficulty": 9,
+            "types": [
+                "jabu"
+            ]
+        },
+        {
+            "name": "7 Hearts",
+            "difficulty": 9,
+            "types": [
+                "hearts"
+            ]
+        },
+        {
+            "name": "15 Gold Skulltula Tokens",
+            "difficulty": 9,
+            "types": [
+                "skull"
+            ]
+        },
+        {
+            "name": "3 Compasses",
+            "difficulty": 9,
+            "types": [
+                "compasses"
+            ]
+        },
+        {
+            "name": "Defeat the Big Octo",
+            "difficulty": 9,
+            "types": [
+                "jabu",
+                "combat"
+            ]
+        },
+        {
+            "name": "Jabu-Jabu's Belly Map and Compass",
+            "difficulty": 9,
+            "types": [
+                "jabu",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Farore's Wind",
+            "difficulty": 10,
+            "types": [
+                "magic",
+                "spell",
+                "zora"
+            ]
+        },
+        {
+            "name": "Song of Time",
+            "difficulty": 10,
+            "types": [
+                "song",
+                "stones"
+            ]
+        },
+        {
+            "name": "3 Bottles",
+            "difficulty": 10,
+            "types": [
+                "bottle"
+            ]
+        },
+        {
+            "name": "Plant 5 Magic Beans",
+            "difficulty": 10,
+            "types": [
+                "beans"
+            ]
+        },
+        {
+            "name": "Zora's Sapphire",
+            "difficulty": 10,
+            "types": [
+                "jabu",
+                "stones"
+            ]
+        },
+        {
+            "name": "All Jabu-Jabu's Belly Skulltulas",
+            "difficulty": 10,
+            "types": [
+                "skull",
+                "jabu"
+            ]
+        },
+        {
+            "name": "Sell the Bunny Hood",
+            "difficulty": 10,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Din's Fire and Farore's Wind",
+            "difficulty": 10,
+            "types": [
+                "spell",
+                "magic"
+            ]
+        },
+        {
+            "name": "Obtain the Ocarina of Time",
+            "difficulty": 10,
+            "types": [
+                "ocarina",
+                "stones"
+            ]
+        },
+        {
+            "name": "Boomerang and 10 Skulltula Tokens",
+            "difficulty": 10,
+            "types": [
+                "jabu",
+                "skull"
+            ]
+        },
+        {
+            "name": "Biggest Bullet Bag and Biggest Bomb Bag",
+            "difficulty": 10,
+            "types": [
+                "slingshot",
+                "bombs"
+            ]
+        },
+        {
+            "name": "All 3 Child Dungeon Maps",
+            "difficulty": 10,
+            "types": [
+                "maps",
+                "stones"
+            ]
+        },
+        {
+            "name": "All 3 Child Dungeon Compasses",
+            "difficulty": 10,
+            "types": [
+                "compasses",
+                "stones"
+            ]
+        },
+        {
+            "name": "Lens of Truth",
+            "difficulty": 11,
+            "types": [
+                "well",
+                "lens"
+            ]
+        },
+        {
+            "name": "8 Hearts",
+            "difficulty": 11,
+            "types": [
+                "hearts"
+            ]
+        },
+        {
+            "name": "20 Gold Skulltula Tokens",
+            "difficulty": 11,
+            "types": [
+                "skull"
+            ]
+        },
+        {
+            "name": "All 3 Spiritual Stones",
+            "difficulty": 11,
+            "types": [
+                "stones"
+            ]
+        },
+        {
+            "name": "Defeat Dead Hand in Bottom of the Well",
+            "difficulty": 11,
+            "types": [
+                "well",
+                "lens"
+            ]
+        },
+        {
+            "name": "Obtain the Mask of Truth",
+            "difficulty": 11,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the Gerudo Mask",
+            "difficulty": 11,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the Goron Mask",
+            "difficulty": 11,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the Zora Mask",
+            "difficulty": 11,
+            "types": [
+                "mask",
+                "trade"
+            ]
+        },
+        {
+            "name": "Enter the Temple of Time as Adult",
+            "difficulty": 11,
+            "types": [
+                "stones",
+                "adult"
+            ]
+        },
+        {
+            "name": "3 Bottles Filled with Different Contents",
+            "difficulty": 11,
+            "types": [
+                "bottle"
+            ]
+        },
+        {
+            "name": "Bottom of the Well Map and Compass",
+            "difficulty": 11,
+            "types": [
+                "well",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Both Deku Nut Upgrades",
+            "difficulty": 12,
+            "types": [
+                "nuts",
+                "scrub"
+            ]
+        },
+        {
+            "name": "40 Deku Nuts",
+            "difficulty": 12,
+            "types": [
+                "nuts",
+                "scrub"
+            ]
+        },
+        {
+            "name": "Hookshot",
+            "difficulty": 12,
+            "types": [
+                "hookshot",
+                "graveyard"
+            ]
+        },
+        {
+            "name": "Song of Storms",
+            "difficulty": 12,
+            "types": [
+                "song",
+                "well"
+            ]
+        },
+        {
+            "name": "50 Bombchus",
+            "difficulty": 12,
+            "types": [
+                "bombchu"
+            ]
+        },
+        {
+            "name": "Market Treasure Chest Game Heart Piece",
+            "difficulty": 12,
+            "types": [
+                "hp",
+                "market",
+                "lens"
+            ]
+        },
+        {
+            "name": "All Bottom of the Well Skulltulas",
+            "difficulty": 12,
+            "types": [
+                "skull",
+                "well"
+            ]
+        },
+        {
+            "name": "All Kokiri Forest Skulltulas",
+            "difficulty": 12,
+            "types": [
+                "skull",
+                "kokiri"
+            ]
+        },
+        {
+            "name": "All Bottom of the Well Small Keys",
+            "difficulty": 12,
+            "types": [
+                "smallkey",
+                "well"
+            ]
+        },
+        {
+            "name": "Obtain the Pocket Cucco",
+            "difficulty": 12,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Learn the Scarecrow's Song",
+            "difficulty": 12,
+            "types": [
+                "song",
+                "scarecrow"
+            ]
+        },
+        {
+            "name": "Summon Pierre at Lake Hylia",
+            "difficulty": 12,
+            "types": [
+                "song",
+                "scarecrow"
+            ]
+        },
+        {
+            "name": "Defeat the Bottom of the Well Like Like",
+            "difficulty": 12,
+            "types": [
+                "well",
+                "combat"
+            ]
+        },
+        {
+            "name": "Obtain the Bottom of the Well Map and Lens of Truth",
+            "difficulty": 12,
+            "types": [
+                "well",
+                "lens",
+                "maps"
+            ]
+        },
+        {
+            "name": "Goron Tunic",
+            "difficulty": 13,
+            "types": [
+                "goron",
+                "tunic"
+            ]
+        },
+        {
+            "name": "All 6 Non-Warp Songs",
+            "difficulty": 13,
+            "types": [
+                "song"
+            ]
+        },
+        {
+            "name": "Bottle of Blue Potion",
+            "difficulty": 13,
+            "types": [
+                "bottle",
+                "potion"
+            ]
+        },
+        {
+            "name": "Graveyard Dampe Race Heart Piece",
+            "difficulty": 13,
+            "types": [
+                "hp",
+                "graveyard",
+                "hookshot"
+            ]
+        },
+        {
+            "name": "Graveyard Magic Bean Heart Piece",
+            "difficulty": 13,
+            "types": [
+                "hp",
+                "graveyard",
+                "beans"
+            ]
+        },
+        {
+            "name": "Zora's River Frogs Song of Storms Heart Piece",
+            "difficulty": 13,
+            "types": [
+                "hp",
+                "river",
+                "song"
+            ]
+        },
+        {
+            "name": "All Lost Woods Skulltulas",
+            "difficulty": 13,
+            "types": [
+                "skull",
+                "woods"
+            ]
+        },
+        {
+            "name": "All Graveyard Skulltulas",
+            "difficulty": 13,
+            "types": [
+                "skull",
+                "graveyard"
+            ]
+        },
+        {
+            "name": "Obtain the Cojiro",
+            "difficulty": 13,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the Odd Mushroom",
+            "difficulty": 13,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Win Epona from Ingo",
+            "difficulty": 13,
+            "types": [
+                "epona",
+                "ranch"
+            ]
+        },
+        {
+            "name": "Stop Link the Goron as Adult",
+            "difficulty": 13,
+            "types": [
+                "goron",
+                "tunic"
+            ]
+        },
+        {
+            "name": "Purchase a Blue Potion from the Old Hag",
+            "difficulty": 13,
+            "types": [
+                "potion",
+                "trade"
+            ]
+        },
+        {
+            "name": "Minuet of Forest",
+            "difficulty": 13,
+            "types": [
+                "warp",
+                "song",
+                "forest"
+            ]
+        },
+        {
+            "name": "Both Market Minigame Heart Pieces",
+            "difficulty": 13,
+            "types": [
+                "hp",
+                "market"
+            ]
+        },
+        {
+            "name": "Both Deku Stick and Both Deku Nut Upgrades",
+            "difficulty": 13,
+            "types": [
+                "sticks",
+                "nuts",
+                "scrub"
+            ]
+        },
+        {
+            "name": "Mask of Truth and 20 Skulltula Tokens",
+            "difficulty": 13,
+            "types": [
+                "mask",
+                "skull"
+            ]
+        },
+        {
+            "name": "All 3 Spiritual Stones and 8 Hearts",
+            "difficulty": 13,
+            "types": [
+                "stones",
+                "hearts"
+            ]
+        },
+        {
+            "name": "All 3 Spiritual Stones and 20 Skulltula Tokens",
+            "difficulty": 13,
+            "types": [
+                "stones",
+                "skull"
+            ]
+        },
+        {
+            "name": "Earn All 5 Rupee Rewards from the Frogs' Non-Warp Songs",
+            "difficulty": 13,
+            "types": [
+                "river",
+                "song"
+            ]
+        },
+        {
+            "name": "Fairy Bow",
+            "difficulty": 14,
+            "types": [
+                "forest",
+                "bow"
+            ]
+        },
+        {
+            "name": "Giant's Knife",
+            "difficulty": 14,
+            "types": [
+                "goron",
+                "trade"
+            ]
+        },
+        {
+            "name": "9 Hearts",
+            "difficulty": 14,
+            "types": [
+                "hearts"
+            ]
+        },
+        {
+            "name": "Death Mountain Crater Wall Heart Piece",
+            "difficulty": 14,
+            "types": [
+                "hp",
+                "crater"
+            ]
+        },
+        {
+            "name": "Zora's River Frogs Ocarina Game Heart Piece",
+            "difficulty": 14,
+            "types": [
+                "hp",
+                "river",
+                "song"
+            ]
+        },
+        {
+            "name": "Lake Hylia Laboratory Roof Heart Piece",
+            "difficulty": 14,
+            "types": [
+                "hp",
+                "lake",
+                "beans"
+            ]
+        },
+        {
+            "name": "Adult Fishing Reward",
+            "difficulty": 14,
+            "types": [
+                "fishing",
+                "lake",
+                "scale"
+            ]
+        },
+        {
+            "name": "5 Dungeon Maps",
+            "difficulty": 14,
+            "types": [
+                "maps"
+            ]
+        },
+        {
+            "name": "All Kakariko Village Skulltulas",
+            "difficulty": 14,
+            "types": [
+                "skull",
+                "kakariko"
+            ]
+        },
+        {
+            "name": "All Goron City Skulltulas",
+            "difficulty": 14,
+            "types": [
+                "skull",
+                "goron"
+            ]
+        },
+        {
+            "name": "All Death Mountain Trail Skulltulas",
+            "difficulty": 14,
+            "types": [
+                "skull",
+                "mountain"
+            ]
+        },
+        {
+            "name": "All Zora's River Skulltulas",
+            "difficulty": 14,
+            "types": [
+                "skull",
+                "river"
+            ]
+        },
+        {
+            "name": "3 Forest Temple Small Keys",
+            "difficulty": 14,
+            "types": [
+                "smallkey",
+                "forest"
+            ]
+        },
+        {
+            "name": "Obtain the Odd Potion",
+            "difficulty": 14,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the Poacher's Saw",
+            "difficulty": 14,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the Gold Scale",
+            "difficulty": 14,
+            "types": [
+                "scale",
+                "fishing"
+            ]
+        },
+        {
+            "name": "Obtain the Cow in Link's House",
+            "difficulty": 14,
+            "types": [
+                "ranch",
+                "epona"
+            ]
+        },
+        {
+            "name": "Bolero of Fire",
+            "difficulty": 14,
+            "types": [
+                "warp",
+                "song",
+                "fire"
+            ]
+        },
+        {
+            "name": "3 Heart Pieces in the Graveyard",
+            "difficulty": 14,
+            "types": [
+                "hp",
+                "graveyard"
+            ]
+        },
+        {
+            "name": "3 Heart Pieces in Zora's River",
+            "difficulty": 14,
+            "types": [
+                "hp",
+                "river"
+            ]
+        },
+        {
+            "name": "Bottled Fairy and Blue Potion",
+            "difficulty": 14,
+            "types": [
+                "bottle",
+                "potion"
+            ]
+        },
+        {
+            "name": "Forest Temple Map and Compass",
+            "difficulty": 14,
+            "types": [
+                "forest",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Defeat the Stalfos in the Forest Temple Bow Room",
+            "difficulty": 14,
+            "types": [
+                "forest",
+                "bow"
+            ]
+        },
+        {
+            "name": "Buy a Giant's Knife and Break It",
+            "difficulty": 14,
+            "types": [
+                "goron",
+                "trade"
+            ]
+        },
+        {
+            "name": "Iron Boots",
+            "difficulty": 15,
+            "types": [
+                "ice",
+                "boots"
+            ]
+        },
+        {
+            "name": "Zora Tunic",
+            "difficulty": 15,
+            "types": [
+                "zora",
+                "tunic"
+            ]
+        },
+        {
+            "name": "Giant's Wallet",
+            "difficulty": 15,
+            "types": [
+                "wallet",
+                "skull"
+            ]
+        },
+        {
+            "name": "500 Rupees",
+            "difficulty": 15,
+            "types": [
+                "wallet",
+                "skull"
+            ]
+        },
+        {
+            "name": "40 Arrows",
+            "difficulty": 15,
+            "types": [
+                "bow",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Bottle of Blue Fire",
+            "difficulty": 15,
+            "types": [
+                "bottle",
+                "ice"
+            ]
+        },
+        {
+            "name": "Zora's Fountain Iceberg Heart Piece",
+            "difficulty": 15,
+            "types": [
+                "hp",
+                "zora",
+                "ice"
+            ]
+        },
+        {
+            "name": "Lake Hylia Laboratory Diving Heart Piece",
+            "difficulty": 15,
+            "types": [
+                "hp",
+                "lake",
+                "scale"
+            ]
+        },
+        {
+            "name": "30 Gold Skulltula Tokens",
+            "difficulty": 15,
+            "types": [
+                "skull"
+            ]
+        },
+        {
+            "name": "Forest Medallion",
+            "difficulty": 15,
+            "types": [
+                "forest",
+                "medallion"
+            ]
+        },
+        {
+            "name": "5 Compasses",
+            "difficulty": 15,
+            "types": [
+                "compasses"
+            ]
+        },
+        {
+            "name": "All Zora's Domain Skulltulas",
+            "difficulty": 15,
+            "types": [
+                "skull",
+                "zora"
+            ]
+        },
+        {
+            "name": "Obtain the Broken Goron's Sword",
+            "difficulty": 15,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Perfect Adult Shooting Gallery",
+            "difficulty": 15,
+            "types": [
+                "bow",
+                "kakariko"
+            ]
+        },
+        {
+            "name": "Unfreeze King Zora",
+            "difficulty": 15,
+            "types": [
+                "zora",
+                "ice"
+            ]
+        },
+        {
+            "name": "Unfreeze the Zora's Domain Shop",
+            "difficulty": 15,
+            "types": [
+                "zora",
+                "ice"
+            ]
+        },
+        {
+            "name": "Defeat a White Wolfos",
+            "difficulty": 15,
+            "types": [
+                "ice",
+                "combat"
+            ]
+        },
+        {
+            "name": "Defeat a Freezard",
+            "difficulty": 15,
+            "types": [
+                "ice",
+                "combat"
+            ]
+        },
+        {
+            "name": "Collect All 5 Silver Rupees in Ice Cavern's Spinning Blade Room",
+            "difficulty": 15,
+            "types": [
+                "ice"
+            ]
+        },
+        {
+            "name": "Serenade of Water",
+            "difficulty": 15,
+            "types": [
+                "warp",
+                "song",
+                "ice"
+            ]
+        },
+        {
+            "name": "Prelude of Light",
+            "difficulty": 15,
+            "types": [
+                "warp",
+                "song",
+                "forest"
+            ]
+        },
+        {
+            "name": "Forest Temple Boss Key",
+            "difficulty": 15,
+            "types": [
+                "bosskey",
+                "forest"
+            ]
+        },
+        {
+            "name": "Obtain the 40 Quiver Upgrade",
+            "difficulty": 15,
+            "types": [
+                "bow",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Defeat the 4 Poe Sisters in Forest Temple",
+            "difficulty": 15,
+            "types": [
+                "forest",
+                "bow"
+            ]
+        },
+        {
+            "name": "Fairy Bow and 30 Bombs",
+            "difficulty": 15,
+            "types": [
+                "bow",
+                "bombs"
+            ]
+        },
+        {
+            "name": "Ice Cavern Map and Compass",
+            "difficulty": 15,
+            "types": [
+                "ice",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Collect Blue Fire from Ice Cavern",
+            "difficulty": 15,
+            "types": [
+                "ice",
+                "bottle"
+            ]
+        },
+        {
+            "name": "Double Magic",
+            "difficulty": 16,
+            "types": [
+                "magic",
+                "crater"
+            ]
+        },
+        {
+            "name": "Plant All 10 Magic Beans",
+            "difficulty": 16,
+            "types": [
+                "beans"
+            ]
+        },
+        {
+            "name": "Bottle of Big Poe",
+            "difficulty": 16,
+            "types": [
+                "bottle",
+                "poe"
+            ]
+        },
+        {
+            "name": "Zora's Fountain Underwater Heart Piece",
+            "difficulty": 16,
+            "types": [
+                "hp",
+                "zora",
+                "boots"
+            ]
+        },
+        {
+            "name": "5 Total Small Keys",
+            "difficulty": 16,
+            "types": [
+                "smallkey"
+            ]
+        },
+        {
+            "name": "All Ice Cavern Skulltulas",
+            "difficulty": 16,
+            "types": [
+                "skull",
+                "ice"
+            ]
+        },
+        {
+            "name": "All Zora's Fountain Skulltulas",
+            "difficulty": 16,
+            "types": [
+                "skull",
+                "zora"
+            ]
+        },
+        {
+            "name": "All Gerudo Valley Skulltulas",
+            "difficulty": 16,
+            "types": [
+                "skull",
+                "valley"
+            ]
+        },
+        {
+            "name": "Obtain the Prescription",
+            "difficulty": 16,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain the Eyeball Frog",
+            "difficulty": 16,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Defeat a Big Poe",
+            "difficulty": 16,
+            "types": [
+                "poe",
+                "epona",
+                "bow"
+            ]
+        },
+        {
+            "name": "Sell a Big Poe",
+            "difficulty": 16,
+            "types": [
+                "poe",
+                "epona",
+                "bow"
+            ]
+        },
+        {
+            "name": "All 3 Tunics",
+            "difficulty": 16,
+            "types": [
+                "tunic",
+                "goron",
+                "zora"
+            ]
+        },
+        {
+            "name": "Epona and Giant's Wallet",
+            "difficulty": 16,
+            "types": [
+                "epona",
+                "wallet"
+            ]
+        },
+        {
+            "name": "Forest Medallion and Epona",
+            "difficulty": 16,
+            "types": [
+                "forest",
+                "epona",
+                "medallion"
+            ]
+        },
+        {
+            "name": "Melt 3 Red Ice Blocks in Ice Cavern",
+            "difficulty": 16,
+            "types": [
+                "ice"
+            ]
+        },
+        {
+            "name": "Obtain the Ice Cavern Map and Iron Boots",
+            "difficulty": 16,
+            "types": [
+                "ice",
+                "boots",
+                "maps"
+            ]
+        },
+        {
+            "name": "Obtain the Fairy Bow and Forest Temple Boss Key",
+            "difficulty": 16,
+            "types": [
+                "forest",
+                "bow",
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Megaton Hammer",
+            "difficulty": 17,
+            "types": [
+                "fire",
+                "hammer"
+            ]
+        },
+        {
+            "name": "3 Warp Songs",
+            "difficulty": 17,
+            "types": [
+                "warp",
+                "song"
+            ]
+        },
+        {
+            "name": "10 Hearts",
+            "difficulty": 17,
+            "types": [
+                "hearts"
+            ]
+        },
+        {
+            "name": "Death Mountain Crater Magic Bean Heart Piece",
+            "difficulty": 17,
+            "types": [
+                "hp",
+                "crater",
+                "beans"
+            ]
+        },
+        {
+            "name": "All Forest Temple Skulltulas",
+            "difficulty": 17,
+            "types": [
+                "skull",
+                "forest"
+            ]
+        },
+        {
+            "name": "All Lake Hylia Skulltulas",
+            "difficulty": 17,
+            "types": [
+                "skull",
+                "lake"
+            ]
+        },
+        {
+            "name": "All Death Mountain Crater Skulltulas",
+            "difficulty": 17,
+            "types": [
+                "skull",
+                "crater"
+            ]
+        },
+        {
+            "name": "4 Fire Temple Small Keys",
+            "difficulty": 17,
+            "types": [
+                "smallkey",
+                "fire"
+            ]
+        },
+        {
+            "name": "Obtain the World's Finest Eye Drops",
+            "difficulty": 17,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Rescue 2 Carpenters",
+            "difficulty": 17,
+            "types": [
+                "fortress"
+            ]
+        },
+        {
+            "name": "Megaton Hammer and Goron Tunic",
+            "difficulty": 17,
+            "types": [
+                "fire",
+                "hammer",
+                "tunic"
+            ]
+        },
+        {
+            "name": "Rescue 4 Gorons in Fire Temple",
+            "difficulty": 17,
+            "types": [
+                "fire"
+            ]
+        },
+        {
+            "name": "Fire Temple Map and Compass",
+            "difficulty": 17,
+            "types": [
+                "fire",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Biggest Quiver",
+            "difficulty": 18,
+            "types": [
+                "bow",
+                "minigame"
+            ]
+        },
+        {
+            "name": "Gerudo Fortress Rooftop Heart Piece",
+            "difficulty": 18,
+            "types": [
+                "hp",
+                "fortress"
+            ]
+        },
+        {
+            "name": "Fire Medallion",
+            "difficulty": 18,
+            "types": [
+                "fire",
+                "medallion"
+            ]
+        },
+        {
+            "name": "Defeat Both Flare Dancers in Fire Temple",
+            "difficulty": 18,
+            "types": [
+                "fire",
+                "combat"
+            ]
+        },
+        {
+            "name": "Obtain the Claim Check",
+            "difficulty": 18,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Obtain Gerudo Membership Card",
+            "difficulty": 18,
+            "types": [
+                "fortress"
+            ]
+        },
+        {
+            "name": "Defeat All 4 Carpenter Cell Guards",
+            "difficulty": 18,
+            "types": [
+                "fortress"
+            ]
+        },
+        {
+            "name": "Sell 3 Big Poes",
+            "difficulty": 18,
+            "types": [
+                "poe",
+                "epona",
+                "bow"
+            ]
+        },
+        {
+            "name": "Fire Temple Boss Key",
+            "difficulty": 18,
+            "types": [
+                "bosskey",
+                "fire"
+            ]
+        },
+        {
+            "name": "2 Heart Pieces in Death Mountain Crater",
+            "difficulty": 18,
+            "types": [
+                "hp",
+                "crater"
+            ]
+        },
+        {
+            "name": "Double Magic and 10 Hearts",
+            "difficulty": 18,
+            "types": [
+                "magic",
+                "hearts"
+            ]
+        },
+        {
+            "name": "Obtain the Megaton Hammer and Fire Temple Boss Key",
+            "difficulty": 18,
+            "types": [
+                "fire",
+                "hammer",
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Longshot",
+            "difficulty": 19,
+            "types": [
+                "water",
+                "hookshot"
+            ]
+        },
+        {
+            "name": "Biggoron's Sword",
+            "difficulty": 19,
+            "types": [
+                "trade"
+            ]
+        },
+        {
+            "name": "Gerudo Horseback Archery Heart Piece",
+            "difficulty": 19,
+            "types": [
+                "hp",
+                "fortress",
+                "bow",
+                "epona"
+            ]
+        },
+        {
+            "name": "40 Gold Skulltula Tokens",
+            "difficulty": 19,
+            "types": [
+                "skull"
+            ]
+        },
+        {
+            "name": "Defeat Dark Link",
+            "difficulty": 19,
+            "types": [
+                "water"
+            ]
+        },
+        {
+            "name": "2 Boss Keys",
+            "difficulty": 19,
+            "types": [
+                "bosskey"
+            ]
+        },
+        {
+            "name": "All Gerudo Fortress Skulltulas",
+            "difficulty": 19,
+            "types": [
+                "skull",
+                "fortress"
+            ]
+        },
+        {
+            "name": "3 Water Temple Small Keys",
+            "difficulty": 19,
+            "types": [
+                "smallkey",
+                "water"
+            ]
+        },
+        {
+            "name": "Obtain the Skulltula House Bombchu Reward",
+            "difficulty": 19,
+            "types": [
+                "skull",
+                "bombchu"
+            ]
+        },
+        {
+            "name": "Biggest Bomb Bag and Biggest Quiver",
+            "difficulty": 19,
+            "types": [
+                "bombs",
+                "bow"
+            ]
+        },
+        {
+            "name": "Forest and Fire Medallions",
+            "difficulty": 19,
+            "types": [
+                "forest",
+                "fire",
+                "medallion"
+            ]
+        },
+        {
+            "name": "Fire Medallion and Double Magic",
+            "difficulty": 19,
+            "types": [
+                "fire",
+                "magic",
+                "medallion"
+            ]
+        },
+        {
+            "name": "Water Temple Map and Compass",
+            "difficulty": 19,
+            "types": [
+                "water",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Obtain the Fire Temple Scarecrow Room Skulltula",
+            "difficulty": 19,
+            "types": [
+                "fire",
+                "skull",
+                "scarecrow"
+            ]
+        },
+        {
+            "name": "Defeat Volvagia Without Taking Damage",
+            "difficulty": 19,
+            "types": [
+                "fire",
+                "combat"
+            ]
+        },
+        {
+            "name": "Hover Boots",
+            "difficulty": 20,
+            "types": [
+                "shadow",
+                "boots"
+            ]
+        },
+        {
+            "name": "Fire Arrows",
+            "difficulty": 20,
+            "types": [
+                "bow",
+                "water",
+                "magic"
+            ]
+        },
+        {
+            "name": "All Fire Temple Skulltulas",
+            "difficulty": 20,
+            "types": [
+                "skull",
+                "fire"
+            ]
+        },
+        {
+            "name": "1500 Points in Horseback Archery",
+            "difficulty": 20,
+            "types": [
+                "bow",
+                "fortress",
+                "epona"
+            ]
+        },
+        {
+            "name": "Requiem of Spirit",
+            "difficulty": 20,
+            "types": [
+                "warp",
+                "song",
+                "desert"
+            ]
+        },
+        {
+            "name": "Longshot and Gold Scale",
+            "difficulty": 20,
+            "types": [
+                "water",
+                "hookshot",
+                "scale"
+            ]
+        },
+        {
+            "name": "Water Temple Boss Key",
+            "difficulty": 20,
+            "types": [
+                "bosskey",
+                "water"
+            ]
+        },
+        {
+            "name": "Cross the Haunted Wasteland",
+            "difficulty": 20,
+            "types": [
+                "desert",
+                "fortress"
+            ]
+        },
+        {
+            "name": "Enter Spirit Temple as Adult",
+            "difficulty": 20,
+            "types": [
+                "spirit",
+                "desert"
+            ]
+        },
+        {
+            "name": "Epona and Biggoron's Sword",
+            "difficulty": 20,
+            "types": [
+                "epona",
+                "trade"
+            ]
+        },
+        {
+            "name": "Defeat the Shadow Temple Dead Hand",
+            "difficulty": 20,
+            "types": [
+                "shadow",
+                "combat"
+            ]
+        },
+        {
+            "name": "Collect 3 Gerudo Training Ground Small Keys",
+            "difficulty": 20,
+            "types": [
+                "training",
+                "smallkey"
+            ]
+        },
+        {
+            "name": "Obtain the Longshot and Water Temple Boss Key",
+            "difficulty": 20,
+            "types": [
+                "water",
+                "hookshot",
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Nayru's Love",
+            "difficulty": 21,
+            "types": [
+                "magic",
+                "spell",
+                "desert"
+            ]
+        },
+        {
+            "name": "Water Medallion",
+            "difficulty": 21,
+            "types": [
+                "water",
+                "medallion"
+            ]
+        },
+        {
+            "name": "Defeat an Iron Knuckle",
+            "difficulty": 21,
+            "types": [
+                "spirit",
+                "combat"
+            ]
+        },
+        {
+            "name": "3 Shadow Temple Small Keys",
+            "difficulty": 21,
+            "types": [
+                "smallkey",
+                "shadow"
+            ]
+        },
+        {
+            "name": "Nocturne of Shadow",
+            "difficulty": 21,
+            "types": [
+                "warp",
+                "song",
+                "shadow"
+            ]
+        },
+        {
+            "name": "All 3 Boots",
+            "difficulty": 21,
+            "types": [
+                "boots",
+                "ice",
+                "shadow"
+            ]
+        },
+        {
+            "name": "Lens of Truth and Hover Boots",
+            "difficulty": 21,
+            "types": [
+                "shadow",
+                "lens",
+                "boots"
+            ]
+        },
+        {
+            "name": "Enter Spirit Temple as Child",
+            "difficulty": 21,
+            "types": [
+                "spirit",
+                "desert"
+            ]
+        },
+        {
+            "name": "Double Magic and Fire Arrows",
+            "difficulty": 21,
+            "types": [
+                "magic",
+                "bow",
+                "water"
+            ]
+        },
+        {
+            "name": "Shadow Temple Map and Compass",
+            "difficulty": 21,
+            "types": [
+                "shadow",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Ice Arrows",
+            "difficulty": 22,
+            "types": [
+                "training",
+                "bow",
+                "magic"
+            ]
+        },
+        {
+            "name": "12 Hearts",
+            "difficulty": 22,
+            "types": [
+                "hearts"
+            ]
+        },
+        {
+            "name": "3 Temple Medallions (excluding Light)",
+            "difficulty": 22,
+            "types": [
+                "medallion"
+            ]
+        },
+        {
+            "name": "8 Dungeon Maps",
+            "difficulty": 22,
+            "types": [
+                "maps"
+            ]
+        },
+        {
+            "name": "3 Boss Keys",
+            "difficulty": 22,
+            "types": [
+                "bosskey"
+            ]
+        },
+        {
+            "name": "All Water Temple Skulltulas",
+            "difficulty": 22,
+            "types": [
+                "skull",
+                "water"
+            ]
+        },
+        {
+            "name": "Silver Gauntlets",
+            "difficulty": 22,
+            "types": [
+                "spirit",
+                "gauntlets"
+            ]
+        },
+        {
+            "name": "Shadow Temple Boss Key",
+            "difficulty": 22,
+            "types": [
+                "bosskey",
+                "shadow"
+            ]
+        },
+        {
+            "name": "Open All 3 Great Fairy Fountains That Grant Spells",
+            "difficulty": 22,
+            "types": [
+                "spell",
+                "magic",
+                "desert"
+            ]
+        },
+        {
+            "name": "Defeat the Spirit Temple Child-Side Iron Knuckle",
+            "difficulty": 22,
+            "types": [
+                "spirit",
+                "combat"
+            ]
+        },
+        {
+            "name": "Collect 6 Gerudo Training Ground Small Keys",
+            "difficulty": 22,
+            "types": [
+                "training",
+                "smallkey"
+            ]
+        },
+        {
+            "name": "Obtain the Hover Boots and Shadow Temple Boss Key",
+            "difficulty": 22,
+            "types": [
+                "shadow",
+                "boots",
+                "bosskey"
+            ]
+        },
+        {
+            "name": "Mirror Shield",
+            "difficulty": 23,
+            "types": [
+                "spirit",
+                "shield"
+            ]
+        },
+        {
+            "name": "All 3 Magic Spells",
+            "difficulty": 23,
+            "types": [
+                "magic",
+                "spell",
+                "desert"
+            ]
+        },
+        {
+            "name": "4 Bottles",
+            "difficulty": 23,
+            "types": [
+                "bottle",
+                "poe"
+            ]
+        },
+        {
+            "name": "Desert Colossus Magic Bean Heart Piece",
+            "difficulty": 23,
+            "types": [
+                "hp",
+                "desert",
+                "beans"
+            ]
+        },
+        {
+            "name": "50 Gold Skulltula Tokens",
+            "difficulty": 23,
+            "types": [
+                "skull"
+            ]
+        },
+        {
+            "name": "Shadow Medallion",
+            "difficulty": 23,
+            "types": [
+                "shadow",
+                "medallion"
+            ]
+        },
+        {
+            "name": "8 Compasses",
+            "difficulty": 23,
+            "types": [
+                "compasses"
+            ]
+        },
+        {
+            "name": "All Desert Colossus Skulltulas",
+            "difficulty": 23,
+            "types": [
+                "skull",
+                "desert"
+            ]
+        },
+        {
+            "name": "3 Spirit Temple Small Keys",
+            "difficulty": 23,
+            "types": [
+                "smallkey",
+                "spirit"
+            ]
+        },
+        {
+            "name": "Obtain the Big Poe Bottle Reward",
+            "difficulty": 23,
+            "types": [
+                "poe",
+                "bottle",
+                "epona",
+                "bow"
+            ]
+        },
+        {
+            "name": "All 3 Shields",
+            "difficulty": 23,
+            "types": [
+                "shield",
+                "spirit"
+            ]
+        },
+        {
+            "name": "Fire Arrows and Ice Arrows",
+            "difficulty": 23,
+            "types": [
+                "bow",
+                "water",
+                "training"
+            ]
+        },
+        {
+            "name": "Obtain the Skulltula House Heart Piece Reward",
+            "difficulty": 23,
+            "types": [
+                "skull",
+                "hp"
+            ]
+        },
+        {
+            "name": "Spirit Temple Map and Compass",
+            "difficulty": 23,
+            "types": [
+                "spirit",
+                "maps",
+                "compasses"
+            ]
+        },
+        {
+            "name": "Defeat the Spirit Temple Adult-Side Iron Knuckle",
+            "difficulty": 23,
+            "types": [
+                "spirit",
+                "combat"
+            ]
+        },
+        {
+            "name": "All 6 Warp Songs",
+            "difficulty": 24,
+            "types": [
+                "warp",
+                "song"
+            ]
+        },
+        {
+            "name": "Spirit Medallion",
+            "difficulty": 24,
+            "types": [
+                "spirit",
+                "medallion"
+            ]
+        },
+        {
+            "name": "All Shadow Temple Skulltulas",
+            "difficulty": 24,
+            "types": [
+                "skull",
+                "shadow"
+            ]
+        },
+        {
+            "name": "Mirror Shield and Silver Gauntlets",
+            "difficulty": 24,
+            "types": [
+                "spirit",
+                "shield",
+                "gauntlets"
+            ]
+        },
+        {
+            "name": "Spirit Temple Boss Key",
+            "difficulty": 24,
+            "types": [
+                "bosskey",
+                "spirit"
+            ]
+        },
+        {
+            "name": "4 Bottles Filled with Different Contents",
+            "difficulty": 24,
+            "types": [
+                "bottle",
+                "poe"
+            ]
+        },
+        {
+            "name": "Water and Shadow Medallions",
+            "difficulty": 24,
+            "types": [
+                "water",
+                "shadow",
+                "medallion"
+            ]
+        },
+        {
+            "name": "All 5 Adult Temple Maps",
+            "difficulty": 24,
+            "types": [
+                "maps",
+                "medallion"
+            ]
+        },
+        {
+            "name": "All 5 Adult Temple Compasses",
+            "difficulty": 24,
+            "types": [
+                "compasses",
+                "medallion"
+            ]
+        },
+        {
+            "name": "Double Defense",
+            "difficulty": 25,
+            "types": [
+                "magic",
+                "spirit"
+            ]
+        },
+        {
+            "name": "Light Arrows",
+            "difficulty": 25,
+            "types": [
+                "medallion",
+                "bow",
+                "magic"
+            ]
+        },
+        {
+            "name": "All 3 Magic Arrow Types",
+            "difficulty": 25,
+            "types": [
+                "medallion",
+                "bow",
+                "magic"
+            ]
+        },
+        {
+            "name": "All 6 Medallions",
+            "difficulty": 25,
+            "types": [
+                "medallion"
+            ]
+        },
+        {
+            "name": "5 Boss Keys",
+            "difficulty": 25,
+            "types": [
+                "bosskey"
+            ]
+        },
+        {
+            "name": "All Spirit Temple Skulltulas",
+            "difficulty": 25,
+            "types": [
+                "skull",
+                "spirit"
+            ]
+        },
+        {
+            "name": "Spirit Medallion and Ice Arrows",
+            "difficulty": 25,
+            "types": [
+                "spirit",
+                "training",
+                "medallion"
+            ]
         }
     ]
 }
