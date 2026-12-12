@@ -16,12 +16,15 @@ function getToken(){
     } catch { return null; }
 }
 let myId=null, colors={}, state=null;
+let gameNames = {};
 const squares=Array.from({length:25},(_,index)=>{
     const b=document.createElement('button'); b.className='square'; b.textContent=`Goal ${index+1}`; b.disabled=true;
     b.onclick=()=>socket.emit('toggleSquare',{index,revision:state?.revision}); $('board').append(b); return b;
 });
 function render(){
     if(!state)return;
+$('board-title').textContent =
+    gameNames[state.gameId] || 'Select a Game';
     const me=state.players.find(p=>p.id===myId), ready=!!me && socket.connected;
     const counts=Object.fromEntries(state.players.map(p=>[p.id,0]));
     const byId=new Map(state.players.map(p=>[p.id,p]));
@@ -52,7 +55,24 @@ socket.on('connect',()=>{ $('connection').textContent='● Connected'; $('connec
 socket.on('disconnect',()=>{ $('connection').textContent='● Disconnected'; $('connection').classList.remove('online'); render(); });
 socket.on('identity',data=>{myId=data.id; token=data.token; try{localStorage.setItem('bingo-player-token',token);}catch{} render();});
 socket.on('palette',data=>{colors=data;render();});
-socket.on('notice',message=>{$('notice').textContent=message;});
+
+socket.on('gameList', games => {
+    gameNames = Object.fromEntries(
+        games.map(g => [g.id, g.name])
+    );
+
+    $('game-select').replaceChildren();
+
+    games.forEach(g => {
+        const o = document.createElement('option');
+        o.value = g.id;
+        o.textContent = `${g.name} (${g.platform})`;
+        $('game-select').append(o);
+    });
+
+    render();
+});
+
 socket.on('gameList',games=>{ $('game-select').replaceChildren(); games.forEach(g=>{const o=document.createElement('option');o.value=g.id;o.textContent=`${g.name} (${g.platform})`;$('game-select').append(o);}); });
 socket.on('state',data=>{if(data.revision!==state?.revision && data.gameId) $('game-select').value=data.gameId; state=data;render();});
 $('name-form').onsubmit=e=>{e.preventDefault();socket.emit('rename',$('player-name').value);$('player-name').blur();};

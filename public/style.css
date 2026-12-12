@@ -16,16 +16,14 @@ button, select { font: inherit; }
     align-items: start;
 }
 .board-panel, .sidebar { min-width: 0; }
-.board-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 12px;
-    color: #a6aab4;
-    font-size: 13px;
-    font-weight: 600;
+#board-title {
+    margin: 0 0 16px;
+    font-size: 24px;
+    font-weight: 650;
+    text-align: center;
+    line-height: 1.25;
 }
+
 #board {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -51,7 +49,7 @@ button, select { font: inherit; }
 }
 .square:hover { filter: brightness(1.18); border-color: #8a919e; }
 button:focus-visible, select:focus-visible { outline: 2px solid #8cb7ff; outline-offset: 2px; }
-.sidebar { display: grid; gap: 14px; padding-top: 30px; }
+.sidebar { display: grid; gap: 14px; padding-top: 46px; }
 .panel {
     display: grid;
     gap: 10px;

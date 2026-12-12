@@ -1,0 +1,2343 @@
+{
+  "id": "a-link-between-worlds",
+  "name": "A Link Between Worlds",
+  "platform": "Nintendo 3DS",
+  "goals": [
+    {
+      "name": "Hylian Shield",
+      "difficulty": 5,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Pegasus Boots",
+      "difficulty": 4,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Power Glove",
+      "difficulty": 3,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Titan’s Mitt",
+      "difficulty": 12,
+      "types": [
+        "equipment",
+        "desert"
+      ]
+    },
+    {
+      "name": "Flippers",
+      "difficulty": 5,
+      "types": [
+        "equipment",
+        "zora"
+      ]
+    },
+    {
+      "name": "Smooth Gem",
+      "difficulty": 4,
+      "types": [
+        "equipment",
+        "zora"
+      ]
+    },
+    {
+      "name": "Stamina Scroll",
+      "difficulty": 13,
+      "types": [
+        "equipment",
+        "ice"
+      ]
+    },
+    {
+      "name": "Blue Mail",
+      "difficulty": 12,
+      "types": [
+        "equipment",
+        "swamp"
+      ]
+    },
+    {
+      "name": "Red Mail",
+      "difficulty": 23,
+      "types": [
+        "equipment",
+        "castle"
+      ]
+    },
+    {
+      "name": "Master Sword",
+      "difficulty": 9,
+      "types": [
+        "equipment",
+        "pendants"
+      ]
+    },
+    {
+      "name": "Master Sword Lv. 2",
+      "difficulty": 15,
+      "types": [
+        "equipment",
+        "ore"
+      ]
+    },
+    {
+      "name": "Master Sword Lv. 3",
+      "difficulty": 21,
+      "types": [
+        "equipment",
+        "ore"
+      ]
+    },
+    {
+      "name": "Lamp",
+      "difficulty": 1,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Captain’s Sword",
+      "difficulty": 1,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Shop Shield",
+      "difficulty": 2,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Pouch",
+      "difficulty": 3,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Bell",
+      "difficulty": 2,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Bug-Catching Net",
+      "difficulty": 2,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Hint Glasses",
+      "difficulty": 1,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Super Lamp",
+      "difficulty": 15,
+      "types": [
+        "equipment",
+        "tower"
+      ]
+    },
+    {
+      "name": "Super Net",
+      "difficulty": 18,
+      "types": [
+        "equipment",
+        "tower"
+      ]
+    },
+    {
+      "name": "Rent 2 Items",
+      "difficulty": 1,
+      "types": [
+        "rental"
+      ]
+    },
+    {
+      "name": "Rent 3 Items",
+      "difficulty": 2,
+      "types": [
+        "rental"
+      ]
+    },
+    {
+      "name": "Rent 6 Items",
+      "difficulty": 4,
+      "types": [
+        "rental"
+      ]
+    },
+    {
+      "name": "Rent 9 Items",
+      "difficulty": 12,
+      "types": [
+        "rental"
+      ]
+    },
+    {
+      "name": "Own 1 Ravio Items",
+      "difficulty": 4,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Own 2 Ravio Items",
+      "difficulty": 6,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Own 3 Ravio Items",
+      "difficulty": 8,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Own 6 Ravio Items",
+      "difficulty": 15,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Own 9 Ravio Items",
+      "difficulty": 21,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Nice Bow",
+      "difficulty": 8,
+      "types": [
+        "maiamai",
+        "ownership",
+        "bow"
+      ]
+    },
+    {
+      "name": "Nice Hammer",
+      "difficulty": 8,
+      "types": [
+        "maiamai",
+        "ownership",
+        "hammer"
+      ]
+    },
+    {
+      "name": "Nice Hookshot",
+      "difficulty": 9,
+      "types": [
+        "maiamai",
+        "ownership",
+        "hookshot"
+      ]
+    },
+    {
+      "name": "Nice Bombs",
+      "difficulty": 8,
+      "types": [
+        "maiamai",
+        "ownership",
+        "bombs"
+      ]
+    },
+    {
+      "name": "Nice Boomerang",
+      "difficulty": 8,
+      "types": [
+        "maiamai",
+        "ownership",
+        "boomerang"
+      ]
+    },
+    {
+      "name": "Nice Fire Rod",
+      "difficulty": 9,
+      "types": [
+        "maiamai",
+        "ownership",
+        "fire rod"
+      ]
+    },
+    {
+      "name": "Nice Ice Rod",
+      "difficulty": 9,
+      "types": [
+        "maiamai",
+        "ownership",
+        "ice rod"
+      ]
+    },
+    {
+      "name": "Nice Tornado Rod",
+      "difficulty": 8,
+      "types": [
+        "maiamai",
+        "ownership",
+        "tornado rod"
+      ]
+    },
+    {
+      "name": "Nice Sand Rod",
+      "difficulty": 13,
+      "types": [
+        "maiamai",
+        "ownership",
+        "sand rod"
+      ]
+    },
+    {
+      "name": "2 Nice Items",
+      "difficulty": 11,
+      "types": [
+        "maiamai",
+        "ownership"
+      ]
+    },
+    {
+      "name": "3 Nice Items",
+      "difficulty": 13,
+      "types": [
+        "maiamai",
+        "ownership"
+      ]
+    },
+    {
+      "name": "4 Nice Items",
+      "difficulty": 16,
+      "types": [
+        "maiamai",
+        "ownership"
+      ]
+    },
+    {
+      "name": "5 Nice Items",
+      "difficulty": 18,
+      "types": [
+        "maiamai",
+        "ownership"
+      ]
+    },
+    {
+      "name": "6 Nice Items",
+      "difficulty": 20,
+      "types": [
+        "maiamai",
+        "ownership"
+      ]
+    },
+    {
+      "name": "9 Nice Items",
+      "difficulty": 24,
+      "types": [
+        "maiamai",
+        "ownership"
+      ]
+    },
+    {
+      "name": "5 Maiamais",
+      "difficulty": 3,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "10 Maiamais",
+      "difficulty": 5,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "15 Maiamais",
+      "difficulty": 7,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "20 Maiamais",
+      "difficulty": 9,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "25 Maiamais",
+      "difficulty": 10,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "30 Maiamais",
+      "difficulty": 12,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "40 Maiamais",
+      "difficulty": 15,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "50 Maiamais",
+      "difficulty": 17,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "75 Maiamais",
+      "difficulty": 22,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "100 Maiamais",
+      "difficulty": 25,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "2 Bottles",
+      "difficulty": 5,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "3 Bottles",
+      "difficulty": 9,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "4 Bottles",
+      "difficulty": 13,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "5 Bottles",
+      "difficulty": 18,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "100 Rupees",
+      "difficulty": 1,
+      "types": [
+        "rupees"
+      ]
+    },
+    {
+      "name": "250 Rupees",
+      "difficulty": 2,
+      "types": [
+        "rupees"
+      ]
+    },
+    {
+      "name": "500 Rupees",
+      "difficulty": 4,
+      "types": [
+        "rupees"
+      ]
+    },
+    {
+      "name": "1,000 Rupees",
+      "difficulty": 7,
+      "types": [
+        "rupees"
+      ]
+    },
+    {
+      "name": "2,000 Rupees",
+      "difficulty": 11,
+      "types": [
+        "rupees"
+      ]
+    },
+    {
+      "name": "5,000 Rupees",
+      "difficulty": 19,
+      "types": [
+        "rupees"
+      ]
+    },
+    {
+      "name": "5 Hearts",
+      "difficulty": 2,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "6 Hearts",
+      "difficulty": 4,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "7 Hearts",
+      "difficulty": 6,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "8 Hearts",
+      "difficulty": 8,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "9 Hearts",
+      "difficulty": 10,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "10 Hearts",
+      "difficulty": 12,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "12 Hearts",
+      "difficulty": 16,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "15 Hearts",
+      "difficulty": 21,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "20 Hearts",
+      "difficulty": 25,
+      "types": [
+        "hearts"
+      ]
+    },
+    {
+      "name": "2 Heart Pieces",
+      "difficulty": 3,
+      "types": [
+        "pieces",
+        "hearts"
+      ]
+    },
+    {
+      "name": "6 Heart Pieces",
+      "difficulty": 7,
+      "types": [
+        "pieces",
+        "hearts"
+      ]
+    },
+    {
+      "name": "10 Heart Pieces",
+      "difficulty": 11,
+      "types": [
+        "pieces",
+        "hearts"
+      ]
+    },
+    {
+      "name": "20 Heart Pieces",
+      "difficulty": 21,
+      "types": [
+        "pieces",
+        "hearts"
+      ]
+    },
+    {
+      "name": "28 Heart Pieces",
+      "difficulty": 25,
+      "types": [
+        "pieces",
+        "hearts"
+      ]
+    },
+    {
+      "name": "Lost Woods Heart Piece",
+      "difficulty": 5,
+      "types": [
+        "pieces"
+      ]
+    },
+    {
+      "name": "Graveyard Heart Piece",
+      "difficulty": 5,
+      "types": [
+        "pieces"
+      ]
+    },
+    {
+      "name": "Zora’s Domain Heart Piece",
+      "difficulty": 7,
+      "types": [
+        "pieces",
+        "zora"
+      ]
+    },
+    {
+      "name": "Hyrule Hotfoot Heart Piece",
+      "difficulty": 7,
+      "types": [
+        "pieces",
+        "hotfoot"
+      ]
+    },
+    {
+      "name": "Cucco Ranch Heart Piece",
+      "difficulty": 8,
+      "types": [
+        "pieces",
+        "cucco"
+      ]
+    },
+    {
+      "name": "Octoball Derby Heart Piece",
+      "difficulty": 10,
+      "types": [
+        "pieces",
+        "octoball"
+      ]
+    },
+    {
+      "name": "Hyrule Rupee Rush Heart Piece",
+      "difficulty": 5,
+      "types": [
+        "pieces",
+        "rush"
+      ]
+    },
+    {
+      "name": "Lorule Rupee Rush Heart Piece",
+      "difficulty": 10,
+      "types": [
+        "pieces",
+        "rush"
+      ]
+    },
+    {
+      "name": "Dark Palace Maze Heart Piece",
+      "difficulty": 9,
+      "types": [
+        "pieces",
+        "dark"
+      ]
+    },
+    {
+      "name": "Turtle Rock Heart Piece",
+      "difficulty": 12,
+      "types": [
+        "pieces",
+        "turtle"
+      ]
+    },
+    {
+      "name": "Skull Woods Area Heart Piece",
+      "difficulty": 11,
+      "types": [
+        "pieces",
+        "skull"
+      ]
+    },
+    {
+      "name": "Lorule Death Mountain Heart Piece",
+      "difficulty": 12,
+      "types": [
+        "pieces",
+        "ice"
+      ]
+    },
+    {
+      "name": "Eastern Palace Area Heart Piece",
+      "difficulty": 6,
+      "types": [
+        "pieces",
+        "eastern"
+      ]
+    },
+    {
+      "name": "Lake Hylia Heart Piece",
+      "difficulty": 8,
+      "types": [
+        "pieces"
+      ]
+    },
+    {
+      "name": "Misery Mire Heart Piece",
+      "difficulty": 14,
+      "types": [
+        "pieces",
+        "desert"
+      ]
+    },
+    {
+      "name": "Lorule Graveyard Heart Piece",
+      "difficulty": 10,
+      "types": [
+        "pieces"
+      ]
+    },
+    {
+      "name": "Bottled Red Potion",
+      "difficulty": 3,
+      "types": [
+        "bottles",
+        "potion"
+      ]
+    },
+    {
+      "name": "Bottled Blue Potion",
+      "difficulty": 8,
+      "types": [
+        "bottles",
+        "potion"
+      ]
+    },
+    {
+      "name": "Bottled Yellow Potion",
+      "difficulty": 6,
+      "types": [
+        "bottles",
+        "potion"
+      ]
+    },
+    {
+      "name": "Bottled Purple Potion",
+      "difficulty": 6,
+      "types": [
+        "bottles",
+        "potion"
+      ]
+    },
+    {
+      "name": "Bottled Fairy",
+      "difficulty": 3,
+      "types": [
+        "bottles",
+        "potion"
+      ]
+    },
+    {
+      "name": "Eastern Palace Compass",
+      "difficulty": 1,
+      "types": [
+        "eastern",
+        "compass"
+      ]
+    },
+    {
+      "name": "Eastern Palace Big Key",
+      "difficulty": 2,
+      "types": [
+        "eastern",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Eastern Palace",
+      "difficulty": 3,
+      "types": [
+        "eastern",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "House of Gales Compass",
+      "difficulty": 3,
+      "types": [
+        "gales",
+        "compass"
+      ]
+    },
+    {
+      "name": "House of Gales Big Key",
+      "difficulty": 5,
+      "types": [
+        "gales",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete House of Gales",
+      "difficulty": 6,
+      "types": [
+        "gales",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Tower of Hera Compass",
+      "difficulty": 3,
+      "types": [
+        "hera",
+        "compass"
+      ]
+    },
+    {
+      "name": "Tower of Hera Big Key",
+      "difficulty": 5,
+      "types": [
+        "hera",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Tower of Hera",
+      "difficulty": 6,
+      "types": [
+        "hera",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Dark Palace Compass",
+      "difficulty": 9,
+      "types": [
+        "dark",
+        "compass"
+      ]
+    },
+    {
+      "name": "Dark Palace Big Key",
+      "difficulty": 11,
+      "types": [
+        "dark",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Dark Palace",
+      "difficulty": 12,
+      "types": [
+        "dark",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Swamp Palace Compass",
+      "difficulty": 11,
+      "types": [
+        "swamp",
+        "compass"
+      ]
+    },
+    {
+      "name": "Swamp Palace Big Key",
+      "difficulty": 13,
+      "types": [
+        "swamp",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Swamp Palace",
+      "difficulty": 14,
+      "types": [
+        "swamp",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Skull Woods Compass",
+      "difficulty": 9,
+      "types": [
+        "skull",
+        "compass"
+      ]
+    },
+    {
+      "name": "Skull Woods Big Key",
+      "difficulty": 11,
+      "types": [
+        "skull",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Skull Woods",
+      "difficulty": 12,
+      "types": [
+        "skull",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Thieves’ Hideout Compass",
+      "difficulty": 7,
+      "types": [
+        "thief",
+        "compass"
+      ]
+    },
+    {
+      "name": "Thieves’ Hideout Big Key",
+      "difficulty": 9,
+      "types": [
+        "thief",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Thieves’ Hideout",
+      "difficulty": 10,
+      "types": [
+        "thief",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Turtle Rock Compass",
+      "difficulty": 10,
+      "types": [
+        "turtle",
+        "compass"
+      ]
+    },
+    {
+      "name": "Turtle Rock Big Key",
+      "difficulty": 12,
+      "types": [
+        "turtle",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Turtle Rock",
+      "difficulty": 13,
+      "types": [
+        "turtle",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Desert Palace Compass",
+      "difficulty": 12,
+      "types": [
+        "desert",
+        "compass"
+      ]
+    },
+    {
+      "name": "Desert Palace Big Key",
+      "difficulty": 14,
+      "types": [
+        "desert",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Desert Palace",
+      "difficulty": 15,
+      "types": [
+        "desert",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Ice Ruins Compass",
+      "difficulty": 12,
+      "types": [
+        "ice",
+        "compass"
+      ]
+    },
+    {
+      "name": "Ice Ruins Big Key",
+      "difficulty": 14,
+      "types": [
+        "ice",
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Complete Ice Ruins",
+      "difficulty": 15,
+      "types": [
+        "ice",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Pendant of Courage",
+      "difficulty": 3,
+      "types": [
+        "pendants",
+        "eastern"
+      ]
+    },
+    {
+      "name": "Pendant of Wisdom",
+      "difficulty": 6,
+      "types": [
+        "pendants",
+        "gales"
+      ]
+    },
+    {
+      "name": "Pendant of Power",
+      "difficulty": 6,
+      "types": [
+        "pendants",
+        "hera"
+      ]
+    },
+    {
+      "name": "All 3 Pendants",
+      "difficulty": 9,
+      "types": [
+        "pendants",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Defeat Yuga in Hyrule Castle",
+      "difficulty": 8,
+      "types": [
+        "pendants",
+        "castle"
+      ]
+    },
+    {
+      "name": "Rescue 2 Sages",
+      "difficulty": 14,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Rescue 3 Sages",
+      "difficulty": 16,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Rescue 4 Sages",
+      "difficulty": 18,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Rescue 5 Sages",
+      "difficulty": 20,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Rescue 6 Sages",
+      "difficulty": 22,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Rescue 7 Sages",
+      "difficulty": 24,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Dark Palace Master Ore",
+      "difficulty": 12,
+      "types": [
+        "ore",
+        "dark"
+      ]
+    },
+    {
+      "name": "Skull Woods Master Ore",
+      "difficulty": 12,
+      "types": [
+        "ore",
+        "skull"
+      ]
+    },
+    {
+      "name": "Thieves’ Hideout Master Ore",
+      "difficulty": 10,
+      "types": [
+        "ore",
+        "thief"
+      ]
+    },
+    {
+      "name": "Lorule Sanctuary Master Ore",
+      "difficulty": 10,
+      "types": [
+        "ore"
+      ]
+    },
+    {
+      "name": "Obtain 2 Master Ore",
+      "difficulty": 15,
+      "types": [
+        "ore"
+      ]
+    },
+    {
+      "name": "Obtain All 4 Master Ore",
+      "difficulty": 21,
+      "types": [
+        "ore"
+      ]
+    },
+    {
+      "name": "3 Dungeon Compasses",
+      "difficulty": 7,
+      "types": [
+        "compass"
+      ]
+    },
+    {
+      "name": "5 Dungeon Compasses",
+      "difficulty": 13,
+      "types": [
+        "compass"
+      ]
+    },
+    {
+      "name": "All 10 Dungeon Compasses",
+      "difficulty": 23,
+      "types": [
+        "compass"
+      ]
+    },
+    {
+      "name": "3 Lorule Dungeon Compasses",
+      "difficulty": 14,
+      "types": [
+        "compass"
+      ]
+    },
+    {
+      "name": "3 Big Keys",
+      "difficulty": 8,
+      "types": [
+        "bigkey"
+      ]
+    },
+    {
+      "name": "5 Big Keys",
+      "difficulty": 14,
+      "types": [
+        "bigkey"
+      ]
+    },
+    {
+      "name": "5 Lorule Dungeon Big Keys",
+      "difficulty": 20,
+      "types": [
+        "bigkey"
+      ]
+    },
+    {
+      "name": "Collect 2 Small Keys in Eastern Palace",
+      "difficulty": 3,
+      "types": [
+        "eastern"
+      ]
+    },
+    {
+      "name": "Collect 3 Small Keys in Dark Palace",
+      "difficulty": 11,
+      "types": [
+        "dark"
+      ]
+    },
+    {
+      "name": "Complete Dark Palace Maze",
+      "difficulty": 11,
+      "types": [
+        "dark"
+      ]
+    },
+    {
+      "name": "Reach Dark Palace Boss Room",
+      "difficulty": 12,
+      "types": [
+        "dark"
+      ]
+    },
+    {
+      "name": "Collect 3 Small Keys in Ice Ruins",
+      "difficulty": 14,
+      "types": [
+        "ice"
+      ]
+    },
+    {
+      "name": "Reach Ice Ruins Boss Room",
+      "difficulty": 15,
+      "types": [
+        "ice"
+      ]
+    },
+    {
+      "name": "Obtain the Sand Rod",
+      "difficulty": 10,
+      "types": [
+        "rental",
+        "thief"
+      ]
+    },
+    {
+      "name": "Activate 3 Weather Vanes",
+      "difficulty": 2,
+      "types": [
+        "vanes"
+      ]
+    },
+    {
+      "name": "Activate 5 Weather Vanes",
+      "difficulty": 4,
+      "types": [
+        "vanes"
+      ]
+    },
+    {
+      "name": "Activate 10 Weather Vanes",
+      "difficulty": 8,
+      "types": [
+        "vanes"
+      ]
+    },
+    {
+      "name": "Activate 15 Weather Vanes",
+      "difficulty": 13,
+      "types": [
+        "vanes"
+      ]
+    },
+    {
+      "name": "Activate 22 Weather Vanes",
+      "difficulty": 21,
+      "types": [
+        "vanes"
+      ]
+    },
+    {
+      "name": "All Hyrule Weather Vanes",
+      "difficulty": 9,
+      "types": [
+        "vanes"
+      ]
+    },
+    {
+      "name": "All Lorule Weather Vanes",
+      "difficulty": 17,
+      "types": [
+        "vanes"
+      ]
+    },
+    {
+      "name": "Enter Lorule",
+      "difficulty": 9,
+      "types": [
+        "explore"
+      ]
+    },
+    {
+      "name": "Enter Lorule Castle",
+      "difficulty": 24,
+      "types": [
+        "explore",
+        "castle"
+      ]
+    },
+    {
+      "name": "Traverse 5 World Cracks",
+      "difficulty": 11,
+      "types": [
+        "explore"
+      ]
+    },
+    {
+      "name": "Traverse 10 World Cracks",
+      "difficulty": 15,
+      "types": [
+        "explore"
+      ]
+    },
+    {
+      "name": "Complete Lost Woods Poe Puzzle",
+      "difficulty": 5,
+      "types": [
+        "explore"
+      ]
+    },
+    {
+      "name": "Rescue All 3 Turtles",
+      "difficulty": 12,
+      "types": [
+        "turtle"
+      ]
+    },
+    {
+      "name": "Open Turtle Rock Entrance",
+      "difficulty": 13,
+      "types": [
+        "turtle"
+      ]
+    },
+    {
+      "name": "Kakariko Merchant Bottle",
+      "difficulty": 2,
+      "types": [
+        "bottles",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Find Lake Hylia Message Bottle",
+      "difficulty": 5,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "Deliver Premium Milk to Mountain Climber",
+      "difficulty": 10,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "Lorule Vacant House Bottle",
+      "difficulty": 10,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "Great Rupee Fairy Bottle",
+      "difficulty": 11,
+      "types": [
+        "bottles",
+        "rupees"
+      ]
+    },
+    {
+      "name": "3 Bottled Fairies",
+      "difficulty": 12,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "2 Bottled Fairies",
+      "difficulty": 7,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "4 Different Bottled Potions",
+      "difficulty": 13,
+      "types": [
+        "bottles",
+        "potion"
+      ]
+    },
+    {
+      "name": "3 Different Bottled Potions",
+      "difficulty": 10,
+      "types": [
+        "bottles",
+        "potion"
+      ]
+    },
+    {
+      "name": "Bottled Bee and Fairy",
+      "difficulty": 5,
+      "types": [
+        "bottles"
+      ]
+    },
+    {
+      "name": "Complete Cucco Ranch Easy",
+      "difficulty": 2,
+      "types": [
+        "cucco"
+      ]
+    },
+    {
+      "name": "Complete Cucco Ranch Medium",
+      "difficulty": 4,
+      "types": [
+        "cucco"
+      ]
+    },
+    {
+      "name": "Score 150 Rupees in Octoball Derby",
+      "difficulty": 12,
+      "types": [
+        "octoball"
+      ]
+    },
+    {
+      "name": "Complete Hyrule Hotfoot in 75 Seconds",
+      "difficulty": 6,
+      "types": [
+        "hotfoot"
+      ]
+    },
+    {
+      "name": "Finish Hyrule Rupee Rush Before Time Expires",
+      "difficulty": 3,
+      "types": [
+        "rush"
+      ]
+    },
+    {
+      "name": "Finish Lorule Rupee Rush Before Time Expires",
+      "difficulty": 8,
+      "types": [
+        "rush"
+      ]
+    },
+    {
+      "name": "Complete Beginner Treacherous Tower",
+      "difficulty": 9,
+      "types": [
+        "tower"
+      ]
+    },
+    {
+      "name": "Complete Intermediate Treacherous Tower",
+      "difficulty": 13,
+      "types": [
+        "tower"
+      ]
+    },
+    {
+      "name": "Complete Advanced Treacherous Tower",
+      "difficulty": 17,
+      "types": [
+        "tower"
+      ]
+    },
+    {
+      "name": "Bee Badge",
+      "difficulty": 6,
+      "types": [
+        "bee"
+      ]
+    },
+    {
+      "name": "Sell a Golden Bee",
+      "difficulty": 5,
+      "types": [
+        "bee"
+      ]
+    },
+    {
+      "name": "Catch 3 Bees",
+      "difficulty": 4,
+      "types": [
+        "bee"
+      ]
+    },
+    {
+      "name": "Catch a Golden Bee",
+      "difficulty": 5,
+      "types": [
+        "bee"
+      ]
+    },
+    {
+      "name": "Purchase a Golden Bee",
+      "difficulty": 5,
+      "types": [
+        "bee"
+      ]
+    },
+    {
+      "name": "Open 5 Overworld Chests",
+      "difficulty": 3,
+      "types": [
+        "chests"
+      ]
+    },
+    {
+      "name": "Open 10 Overworld Chests",
+      "difficulty": 6,
+      "types": [
+        "chests"
+      ]
+    },
+    {
+      "name": "Open 20 Overworld Chests",
+      "difficulty": 11,
+      "types": [
+        "chests"
+      ]
+    },
+    {
+      "name": "Obtain a Gold Rupee",
+      "difficulty": 5,
+      "types": [
+        "chests"
+      ]
+    },
+    {
+      "name": "Obtain 3 Gold Rupees",
+      "difficulty": 10,
+      "types": [
+        "chests"
+      ]
+    },
+    {
+      "name": "Obtain a Silver Rupee",
+      "difficulty": 2,
+      "types": [
+        "chests"
+      ]
+    },
+    {
+      "name": "Complete 3 Rupee Treasure Caves",
+      "difficulty": 5,
+      "types": [
+        "chests"
+      ]
+    },
+    {
+      "name": "Complete 5 Rupee Treasure Caves",
+      "difficulty": 9,
+      "types": [
+        "chests"
+      ]
+    },
+    {
+      "name": "Donate 1,000 Rupees to Great Rupee Fairy",
+      "difficulty": 11,
+      "types": [
+        "rupees",
+        "bottles"
+      ]
+    },
+    {
+      "name": "5 Monster Tails",
+      "difficulty": 4,
+      "types": [
+        "materials",
+        "tails"
+      ]
+    },
+    {
+      "name": "10 Monster Tails",
+      "difficulty": 7,
+      "types": [
+        "materials",
+        "tails"
+      ]
+    },
+    {
+      "name": "5 Monster Horns",
+      "difficulty": 4,
+      "types": [
+        "materials",
+        "horns"
+      ]
+    },
+    {
+      "name": "10 Monster Horns",
+      "difficulty": 7,
+      "types": [
+        "materials",
+        "horns"
+      ]
+    },
+    {
+      "name": "5 Monster Guts",
+      "difficulty": 4,
+      "types": [
+        "materials",
+        "guts"
+      ]
+    },
+    {
+      "name": "10 Monster Guts",
+      "difficulty": 7,
+      "types": [
+        "materials",
+        "guts"
+      ]
+    },
+    {
+      "name": "5 of Each Monster Material",
+      "difficulty": 9,
+      "types": [
+        "materials"
+      ]
+    },
+    {
+      "name": "10 of Each Monster Material",
+      "difficulty": 13,
+      "types": [
+        "materials"
+      ]
+    },
+    {
+      "name": "Brew 3 Different Potions",
+      "difficulty": 10,
+      "types": [
+        "materials",
+        "potion"
+      ]
+    },
+    {
+      "name": "Purchase Foul Fruit",
+      "difficulty": 2,
+      "types": [
+        "misc"
+      ]
+    },
+    {
+      "name": "Purchase Scoot Fruit",
+      "difficulty": 2,
+      "types": [
+        "misc"
+      ]
+    },
+    {
+      "name": "Use Foul Fruit Against an Enemy",
+      "difficulty": 3,
+      "types": [
+        "misc"
+      ]
+    },
+    {
+      "name": "Use Scoot Fruit Inside a Dungeon",
+      "difficulty": 4,
+      "types": [
+        "misc"
+      ]
+    },
+    {
+      "name": "Defeat a Lynel",
+      "difficulty": 9,
+      "types": [
+        "misc"
+      ]
+    },
+    {
+      "name": "Defeat an Enemy Using Super Net",
+      "difficulty": 16,
+      "types": [
+        "misc",
+        "tower"
+      ]
+    },
+    {
+      "name": "Receive Rupees from Rosso",
+      "difficulty": 3,
+      "types": [
+        "misc"
+      ]
+    },
+    {
+      "name": "Enter 3 Lorule Dungeons",
+      "difficulty": 14,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Enter 5 Lorule Dungeons",
+      "difficulty": 17,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Enter All 7 Lorule Dungeons",
+      "difficulty": 20,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Complete a Lorule Dungeon Wearing Green Mail",
+      "difficulty": 13,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Complete 2 Lorule Dungeons Without Sword Upgrade",
+      "difficulty": 16,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Complete 3 Lorule Dungeons Without Sword Upgrade",
+      "difficulty": 19,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Obtain Triforce of Courage",
+      "difficulty": 24,
+      "types": [
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Defeat Yuga-Ganon",
+      "difficulty": 25,
+      "types": [
+        "dungeon",
+        "castle"
+      ]
+    },
+    {
+      "name": "Rescue Thief Girl from Her Cell",
+      "difficulty": 10,
+      "types": [
+        "thief"
+      ]
+    },
+    {
+      "name": "Return Both Eyeballs in Skull Woods",
+      "difficulty": 12,
+      "types": [
+        "skull"
+      ]
+    },
+    {
+      "name": "Drain Water Outside Swamp Palace",
+      "difficulty": 11,
+      "types": [
+        "swamp"
+      ]
+    },
+    {
+      "name": "Open Desert Palace Entrance",
+      "difficulty": 13,
+      "types": [
+        "desert"
+      ]
+    },
+    {
+      "name": "Reach Top of Tower of Hera",
+      "difficulty": 6,
+      "types": [
+        "hera"
+      ]
+    },
+    {
+      "name": "Reach House of Gales Boss Room",
+      "difficulty": 6,
+      "types": [
+        "gales"
+      ]
+    },
+    {
+      "name": "Pegasus Boots and Power Glove",
+      "difficulty": 6,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Pegasus Boots and Flippers",
+      "difficulty": 7,
+      "types": [
+        "equipment",
+        "zora"
+      ]
+    },
+    {
+      "name": "Hylian Shield and Blue Mail",
+      "difficulty": 15,
+      "types": [
+        "equipment",
+        "swamp"
+      ]
+    },
+    {
+      "name": "Hylian Shield and Red Mail",
+      "difficulty": 24,
+      "types": [
+        "equipment",
+        "castle"
+      ]
+    },
+    {
+      "name": "Titan’s Mitt and Stamina Scroll",
+      "difficulty": 18,
+      "types": [
+        "desert",
+        "ice"
+      ]
+    },
+    {
+      "name": "Master Sword Lv. 2 and Blue Mail",
+      "difficulty": 18,
+      "types": [
+        "ore",
+        "swamp"
+      ]
+    },
+    {
+      "name": "Master Sword Lv. 3 and Red Mail",
+      "difficulty": 25,
+      "types": [
+        "ore",
+        "castle"
+      ]
+    },
+    {
+      "name": "Super Lamp and Super Net",
+      "difficulty": 19,
+      "types": [
+        "tower"
+      ]
+    },
+    {
+      "name": "Nice Hookshot and Nice Hammer",
+      "difficulty": 13,
+      "types": [
+        "maiamai",
+        "ownership"
+      ]
+    },
+    {
+      "name": "Nice Sand Rod and Nice Tornado Rod",
+      "difficulty": 17,
+      "types": [
+        "maiamai",
+        "desert"
+      ]
+    },
+    {
+      "name": "Nice Boomerang and Nice Ice Rod",
+      "difficulty": 13,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "Nice Bow and Nice Bombs",
+      "difficulty": 13,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "Nice Fire Rod and Nice Ice Rod",
+      "difficulty": 14,
+      "types": [
+        "maiamai"
+      ]
+    },
+    {
+      "name": "3 Bottles and 30 Maiamais",
+      "difficulty": 14,
+      "types": [
+        "bottles",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "5 Bottles and 50 Maiamais",
+      "difficulty": 21,
+      "types": [
+        "bottles",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "10 Hearts and 1,000 Rupees",
+      "difficulty": 13,
+      "types": [
+        "hearts",
+        "rupees"
+      ]
+    },
+    {
+      "name": "8 Hearts and 3 Nice Items",
+      "difficulty": 15,
+      "types": [
+        "hearts",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "12 Hearts and 6 Nice Items",
+      "difficulty": 22,
+      "types": [
+        "hearts",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "All 3 Pendants and 20 Maiamais",
+      "difficulty": 12,
+      "types": [
+        "pendants",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "Rescue 3 Sages and Blue Mail",
+      "difficulty": 17,
+      "types": [
+        "dungeon",
+        "swamp"
+      ]
+    },
+    {
+      "name": "Rescue 5 Sages and 50 Maiamais",
+      "difficulty": 22,
+      "types": [
+        "dungeon",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "Pegasus Boots and 500 Rupees",
+      "difficulty": 5,
+      "types": [
+        "equipment",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Power Glove and 10 Maiamais",
+      "difficulty": 6,
+      "types": [
+        "equipment",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "Flippers and 2 Bottles",
+      "difficulty": 7,
+      "types": [
+        "zora",
+        "bottles"
+      ]
+    },
+    {
+      "name": "Titan’s Mitt and 30 Maiamais",
+      "difficulty": 15,
+      "types": [
+        "desert",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "Hylian Shield and 8 Hearts",
+      "difficulty": 10,
+      "types": [
+        "equipment",
+        "hearts"
+      ]
+    },
+    {
+      "name": "Pegasus Boots and Bug-Catching Net",
+      "difficulty": 4,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Power Glove and Hylian Shield",
+      "difficulty": 5,
+      "types": [
+        "equipment"
+      ]
+    },
+    {
+      "name": "Pouch and 2 Bottles",
+      "difficulty": 6,
+      "types": [
+        "equipment",
+        "bottles"
+      ]
+    },
+    {
+      "name": "Complete Eastern Palace and 10 Maiamais",
+      "difficulty": 7,
+      "types": [
+        "eastern",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "Master Sword and 8 Hearts",
+      "difficulty": 11,
+      "types": [
+        "pendants",
+        "hearts"
+      ]
+    },
+    {
+      "name": "Rescue 4 Sages and 12 Hearts",
+      "difficulty": 20,
+      "types": [
+        "dungeon",
+        "hearts"
+      ]
+    },
+    {
+      "name": "Rescue 5 Sages and Own All 9 Items",
+      "difficulty": 23,
+      "types": [
+        "dungeon",
+        "ownership"
+      ]
+    },
+    {
+      "name": "Rescue 3 Sages and 5 Bottles",
+      "difficulty": 20,
+      "types": [
+        "dungeon",
+        "bottles"
+      ]
+    },
+    {
+      "name": "Rescue All 7 Sages and 15 Hearts",
+      "difficulty": 25,
+      "types": [
+        "dungeon",
+        "hearts"
+      ]
+    },
+    {
+      "name": "Master Sword Lv. 3 and 75 Maiamais",
+      "difficulty": 24,
+      "types": [
+        "ore",
+        "maiamai"
+      ]
+    },
+    {
+      "name": "Red Mail and 5 Bottles",
+      "difficulty": 24,
+      "types": [
+        "castle",
+        "bottles"
+      ]
+    },
+    {
+      "name": "Red Mail and 15 Hearts",
+      "difficulty": 25,
+      "types": [
+        "castle",
+        "hearts"
+      ]
+    },
+    {
+      "name": "All 9 Nice Items and 15 Hearts",
+      "difficulty": 25,
+      "types": [
+        "maiamai",
+        "hearts"
+      ]
+    },
+    {
+      "name": "All 9 Nice Items and Master Sword Lv. 3",
+      "difficulty": 25,
+      "types": [
+        "maiamai",
+        "ore"
+      ]
+    },
+    {
+      "name": "All 4 Master Ore and All 10 Compasses",
+      "difficulty": 24,
+      "types": [
+        "ore",
+        "compass"
+      ]
+    },
+    {
+      "name": "75 Maiamais and All Weather Vanes",
+      "difficulty": 24,
+      "types": [
+        "maiamai",
+        "vanes"
+      ]
+    },
+    {
+      "name": "5 Bottles and All 4 Master Ore",
+      "difficulty": 22,
+      "types": [
+        "bottles",
+        "ore"
+      ]
+    },
+    {
+      "name": "100 Maiamais and All 7 Sages",
+      "difficulty": 25,
+      "types": [
+        "maiamai",
+        "dungeon"
+      ]
+    },
+    {
+      "name": "Complete House of Gales and Tower of Hera",
+      "difficulty": 8,
+      "types": [
+        "dungeon",
+        "gales",
+        "hera"
+      ]
+    },
+    {
+      "name": "Complete Dark Palace and Skull Woods",
+      "difficulty": 16,
+      "types": [
+        "dungeon",
+        "dark",
+        "skull"
+      ]
+    },
+    {
+      "name": "Complete Swamp Palace and Turtle Rock",
+      "difficulty": 18,
+      "types": [
+        "dungeon",
+        "swamp",
+        "turtle"
+      ]
+    },
+    {
+      "name": "Complete Thieves’ Hideout and Desert Palace",
+      "difficulty": 17,
+      "types": [
+        "dungeon",
+        "thief",
+        "desert"
+      ]
+    },
+    {
+      "name": "Complete Tower of Hera and Ice Ruins",
+      "difficulty": 17,
+      "types": [
+        "dungeon",
+        "hera",
+        "ice"
+      ]
+    },
+    {
+      "name": "Complete Dark Palace and Ice Ruins",
+      "difficulty": 19,
+      "types": [
+        "dungeon",
+        "dark",
+        "ice"
+      ]
+    },
+    {
+      "name": "Complete Skull Woods and Turtle Rock",
+      "difficulty": 17,
+      "types": [
+        "dungeon",
+        "skull",
+        "turtle"
+      ]
+    },
+    {
+      "name": "Complete Swamp Palace and Desert Palace",
+      "difficulty": 19,
+      "types": [
+        "dungeon",
+        "swamp",
+        "desert"
+      ]
+    },
+    {
+      "name": "Complete Thieves’ Hideout and Dark Palace",
+      "difficulty": 15,
+      "types": [
+        "dungeon",
+        "thief",
+        "dark"
+      ]
+    },
+    {
+      "name": "Complete Ice Ruins and Turtle Rock",
+      "difficulty": 19,
+      "types": [
+        "dungeon",
+        "ice",
+        "turtle"
+      ]
+    },
+    {
+      "name": "Rent Bow and Hammer",
+      "difficulty": 1,
+      "types": [
+        "rental"
+      ]
+    },
+    {
+      "name": "Rent Fire Rod and Ice Rod",
+      "difficulty": 2,
+      "types": [
+        "rental"
+      ]
+    },
+    {
+      "name": "Rent Hookshot and Tornado Rod",
+      "difficulty": 2,
+      "types": [
+        "rental"
+      ]
+    },
+    {
+      "name": "Own Bow and Bombs",
+      "difficulty": 6,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Own Fire Rod and Ice Rod",
+      "difficulty": 6,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Own Hammer and Hookshot",
+      "difficulty": 6,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Own Sand Rod and Tornado Rod",
+      "difficulty": 12,
+      "types": [
+        "ownership",
+        "rupees"
+      ]
+    },
+    {
+      "name": "Own All 3 Elemental Rods",
+      "difficulty": 13,
+      "types": [
+        "ownership"
+      ]
+    },
+    {
+      "name": "Own 3 Items Without Nice Upgrades",
+      "difficulty": 8,
+      "types": [
+        "ownership"
+      ]
+    },
+    {
+      "name": "Visit Mother Maiamai",
+      "difficulty": 3,
+      "types": [
+        "explore"
+      ]
+    },
+    {
+      "name": "Visit Lorule Blacksmith",
+      "difficulty": 10,
+      "types": [
+        "explore"
+      ]
+    },
+    {
+      "name": "Visit Great Rupee Fairy",
+      "difficulty": 10,
+      "types": [
+        "explore"
+      ]
+    },
+    {
+      "name": "Visit Both Milk Bars",
+      "difficulty": 10,
+      "types": [
+        "explore"
+      ]
+    },
+    {
+      "name": "Catch a Fairy in Each World",
+      "difficulty": 10,
+      "types": [
+        "explore",
+        "bottles"
+      ]
+    },
+    {
+      "name": "3 Heart Pieces Before Entering Lorule",
+      "difficulty": 6,
+      "types": [
+        "explore",
+        "hearts"
+      ]
+    },
+    {
+      "name": "10 Maiamais Before Entering Lorule",
+      "difficulty": 6,
+      "types": [
+        "explore",
+        "maiamai"
+      ]
+    }
+  ]
+}
